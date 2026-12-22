@@ -65,13 +65,15 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}@keyframes modalUp{from{opacity:0;transform:translateY(8px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
 @media(max-width:390px){.head-actions button{padding:8px 7px;font-size:11px}nav{gap:1px;width:calc(100% - 18px)}nav button{font-size:10px}.item-actions{gap:1px}.iconbtn{padding:7px 6px;font-size:11px}.task-item .grow strong{font-size:14px}}
 .question-book{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.question-book:last-child{border:0}.weekday-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.weekday-grid label{margin:0}.weekday-grid input{width:100%;min-height:38px;padding:4px;text-align:center}.question-state{font-size:11px;padding:4px 8px;border-radius:99px;background:var(--soft);color:var(--muted)}.notification-link{width:100%;text-align:left;background:transparent;color:var(--fg);padding:12px 0;border-bottom:1px solid var(--line);border-radius:0;display:block}.notification-link:last-child{border:0}.answer-note{white-space:pre-wrap;font-size:13px;color:var(--muted);margin-top:6px}
+/* refined notification entry + center */
+.notification-trigger{position:relative!important;width:42px;height:42px;min-height:42px;padding:0!important;border:1px solid var(--line)!important;border-radius:15px!important;background:var(--card)!important;color:var(--fg)!important;box-shadow:0 2px 8px #00000008;transition:transform .15s ease,background .15s ease}.notification-trigger:active{transform:scale(.94)}.notification-trigger svg{width:20px;height:20px;display:block}.notification-badge{position:absolute;top:-5px;right:-5px;min-width:18px;height:18px;padding:0 5px;border:2px solid var(--page-bg);border-radius:99px;background:#e5484d;color:white;font-size:10px;font-weight:750;line-height:14px;display:flex;align-items:center;justify-content:center}.notification-badge:empty,.notification-badge[data-count="0"]{display:none}.notification-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:18px 2px 14px}.notification-title{display:flex;align-items:center;gap:10px}.notification-title-icon{width:38px;height:38px;border-radius:13px;background:var(--soft);display:grid;place-items:center}.notification-title-icon svg{width:19px;height:19px}.notification-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:5px;background:var(--soft);border-radius:15px;margin-bottom:13px}.notification-tabs button{min-height:38px;padding:7px 5px;border-radius:11px;background:transparent;color:var(--muted);font-size:12px;font-weight:650}.notification-tabs button.active{background:var(--card);color:var(--fg);box-shadow:0 1px 5px #00000012}.notification-card{width:100%;display:flex;align-items:flex-start;gap:11px;text-align:left;padding:14px 12px;margin:0 0 8px;border:1px solid var(--line);border-radius:15px;background:var(--card);color:var(--fg);min-height:unset;box-shadow:0 2px 8px #00000006}.notification-card:last-child{margin-bottom:0}.notification-card:active{transform:scale(.99)}.notification-card-dot{width:8px;height:8px;flex:0 0 8px;margin-top:6px;border-radius:50%;background:#4388df}.notification-card-dot.past{background:#e29a43}.notification-card-dot.done{background:#36a477}.notification-card-main{flex:1;min-width:0}.notification-card-main strong{display:block;font-size:14px;line-height:1.45}.notification-card-main .muted{display:block;margin-top:4px;font-size:12px;line-height:1.5}.notification-card-arrow{color:var(--muted);font-size:19px;line-height:1}.notification-empty{padding:34px 16px;text-align:center;color:var(--muted);font-size:13px}.notification-empty svg{width:28px;height:28px;margin-bottom:9px;opacity:.55}.notification-footnote{padding:4px 5px 12px;font-size:11px;line-height:1.6;color:var(--muted)}.question-focus{background:color-mix(in srgb,#4388df 9%,var(--card));border-radius:12px;padding:8px 10px;outline:1px solid color-mix(in srgb,#4388df 32%,transparent)}
 
 </style>
 </head>
 <body>
 <header>
   <div><h1>StudyFlow<span style="font-weight:400">.</span></h1><div class="sub">讓每一天的努力都有方向</div></div>
-  <div class="head-actions"><button class="ghost" id="notificationBtn" aria-label="通知" type="button">♧ <span id="notificationCount" class="pill">0</span></button><button class="ghost" id="themeBtn" aria-label="切換深色模式" type="button">◐</button></div>
+  <div class="head-actions"><button class="notification-trigger" id="notificationBtn" aria-label="開啟通知中心" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg><span id="notificationCount" class="notification-badge" data-count="0"></span></button><button class="ghost" id="themeBtn" aria-label="切換深色模式" type="button">◐</button></div>
 </header>
 <nav id="tabs" aria-label="主要功能">
   <button class="active" data-tab="today" type="button">今日</button>
@@ -319,6 +321,8 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
 
   let questionSubjectId = '';
   let questionBookId = '';
+  let notificationFilter = 'today';
+  let focusQuestionId = '';
   function nextTeacherDate(days) {
     const today = new Date(); today.setHours(0,0,0,0);
     for (let offset=0; offset<=7; offset++) {
@@ -332,7 +336,7 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
   function dateTimeLabel(value) { if(!value) return '未設定'; const d=new Date(value); if(Number.isNaN(d.getTime())) return value; return `${d.getFullYear()}/${d.getMonth()+1}/${d.getDate()} ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`; }
   function updateNotificationCount() {
     const count=(db.questions||[]).filter(q=>!q.done && q.remindAt && q.remindAt.slice(0,10)<=localDate()).length;
-    const el=$('#notificationCount'); if(el) el.textContent=String(count);
+    const el=$('#notificationCount'); if(el){el.textContent=count>99?'99+':String(count);el.dataset.count=String(count);el.setAttribute('aria-label',count+' 個今日或逾期提醒');}
   }
   function questionsView() {
     const subjects=db.subjects||[];
@@ -344,7 +348,7 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
       const pending=list.filter(q=>!q.done), completed=list.filter(q=>q.done);
       const weekdays=['','一','二','三','四','五','六','日'];
       const days=(book.teacherDays||[]).map(d=>'週'+weekdays[d]).join('、') || '尚未設定';
-      const row=q=>`<div class="item"><div class="grow"><strong>第 ${esc(q.page)} 頁｜${esc(q.title||'待問問題')}</strong><small>${esc(q.remindAt?dateTimeLabel(q.remindAt):'未設定提醒')}</small>${q.detail?`<div class="muted">${esc(q.detail)}</div>`:''}${q.done&&q.answer?`<div class="answer-note">老師解答：${esc(q.answer)}</div>`:''}</div>${q.done?'<span class="question-state">已詢問</span>':`<button class="secondary iconbtn" type="button" data-action="answer-question" data-id="${esc(q.id)}">問完了</button>`}<button class="ghost iconbtn" type="button" data-action="edit-question" data-id="${esc(q.id)}">編輯</button></div>`;
+      const row=q=>`<div class="item ${focusQuestionId===q.id?'question-focus':''}" data-question-id="${esc(q.id)}"><div class="grow"><strong>第 ${esc(q.page)} 頁｜${esc(q.title||'待問問題')}</strong><small>${esc(q.remindAt?dateTimeLabel(q.remindAt):'未設定提醒')}</small>${q.detail?`<div class="muted">${esc(q.detail)}</div>`:''}${q.done&&q.answer?`<div class="answer-note">老師解答：${esc(q.answer)}</div>`:''}</div>${q.done?'<span class="question-state">已詢問</span>':`<button class="secondary iconbtn" type="button" data-action="answer-question" data-id="${esc(q.id)}">問完了</button>`}<button class="ghost iconbtn" type="button" data-action="edit-question" data-id="${esc(q.id)}">編輯</button></div>`;
       return `<div class="row sectionhead"><button class="ghost" type="button" data-action="back-question-subject">‹ 返回</button><div class="head-actions"><button class="secondary" type="button" data-action="edit-question-book" data-id="${esc(book.id)}">書本設定</button><button type="button" data-action="add-question" data-id="${esc(book.id)}">＋ 新增問題</button></div></div><div class="panel"><h2>${esc(book.name)}</h2><div class="muted">${esc(subjectName(book.subject))} · 老師可詢問：${esc(days)}</div></div><div class="panel"><h2>待問問題 · ${pending.length}</h2>${pending.map(row).join('')||'<div class="empty">目前沒有待問問題。</div>'}</div><div class="panel"><details class="stats-detail"><summary>已完成待問清單 <span class="muted">${completed.length} 題</span></summary><div class="stats-detail-body">${completed.map(row).join('')||'<div class="empty">尚無已完成問題。</div>'}</div></details></div>`;
     }
     if(questionSubjectId) {
@@ -357,11 +361,25 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
     return `<div class="sectionhead"><h2>待問問題</h2></div><div class="panel"><p class="muted">依科目整理書本與需要向老師詢問的問題。</p>${cards}</div>`;
   }
   function notificationsView() {
-    const open=(db.questions||[]).filter(q=>!q.done && q.remindAt).sort((a,b)=>a.remindAt.localeCompare(b.remindAt));
-    const today=open.filter(q=>q.remindAt.slice(0,10)===localDate());
-    const past=open.filter(q=>q.remindAt.slice(0,10)<localDate());
-    const row=q=>{const book=(db.questionBooks||[]).find(b=>b.id===q.bookId);return `<button class="notification-link" type="button" data-action="open-question-from-notice" data-id="${esc(q.id)}"><div class="row"><strong>${esc(subjectName(q.subject))}｜${esc(book?.name||'書本已移除')}</strong><span class="muted">›</span></div><div>${esc(q.title||'待問問題')} · 第 ${esc(q.page)} 頁</div><small class="muted">提醒：${esc(dateTimeLabel(q.remindAt))}</small></button>`;};
-    return `<div class="sectionhead"><h2>通知中心</h2><span class="pill">${open.length} 個未完成提醒</span></div><div class="panel"><h2>當天通知 · ${today.length}</h2>${today.map(row).join('')||'<div class="empty">今天沒有待問提醒。</div>'}</div><div class="panel"><h2>已過去 · ${past.length}</h2>${past.map(row).join('')||'<div class="empty">沒有逾期提醒。</div>'}</div><div class="muted" style="padding:0 4px 12px">提醒會在 StudyFlow 開啟時顯示於通知中心；關閉網頁時不會發送背景推播。</div>`;
+    const all=(db.questions||[]).filter(q=>q.remindAt).slice().sort((a,b)=>String(a.remindAt).localeCompare(String(b.remindAt)));
+    const pending=all.filter(q=>!q.done);
+    const today=pending.filter(q=>q.remindAt.slice(0,10)===localDate());
+    const past=pending.filter(q=>q.remindAt.slice(0,10)<localDate());
+    const completed=all.filter(q=>q.done).sort((a,b)=>String(b.doneAt||'').localeCompare(String(a.doneAt||'')));
+    const groups={today,past,completed};
+    const active=groups[notificationFilter]||today;
+    const labels={today:'當天',past:'已過去',completed:'已完成'};
+    const row=q=>{
+      const book=(db.questionBooks||[]).find(b=>b.id===q.bookId);
+      const status=q.done?'已詢問':(q.remindAt.slice(0,10)<localDate()?'逾期':'待詢問');
+      const dot=q.done?'done':(status==='逾期'?'past':'');
+      return `<button class="notification-card" type="button" data-action="open-question-from-notice" data-id="${esc(q.id)}"><span class="notification-card-dot ${dot}"></span><span class="notification-card-main"><strong>${esc(subjectName(q.subject))}・${esc(book?.name||'書本已移除')}｜第 ${esc(q.page)} 頁</strong><span class="muted">${esc(q.title||'待問問題')}${q.done?' · 已完成詢問':''}</span><span class="muted">${q.done?'完成：'+esc(dateTimeLabel(q.doneAt)): '提醒：'+esc(dateTimeLabel(q.remindAt))}</span></span><span class="notification-card-arrow">›</span></button>`;
+    };
+    const empty=`<div class="notification-empty"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg><div>${notificationFilter==='today'?'今天沒有需要提醒的問題。':notificationFilter==='past'?'目前沒有逾期問題。':'還沒有已完成的詢問紀錄。'}</div></div>`;
+    return `<div class="notification-head"><div class="notification-title"><span class="notification-title-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg></span><div><h2 style="margin:0">通知中心</h2><div class="muted">待問問題的提醒與紀錄</div></div></div><span class="pill">${pending.length} 個待處理</span></div>
+      <div class="notification-tabs"><button type="button" data-action="notification-filter" data-filter="today" class="${notificationFilter==='today'?'active':''}">當天 ${today.length}</button><button type="button" data-action="notification-filter" data-filter="past" class="${notificationFilter==='past'?'active':''}">已過去 ${past.length}</button><button type="button" data-action="notification-filter" data-filter="completed" class="${notificationFilter==='completed'?'active':''}">已完成 ${completed.length}</button></div>
+      <div class="panel" style="padding:5px 12px">${active.map(row).join('')||empty}</div>
+      <div class="notification-footnote">通知會依照每道問題設定的提醒日期與時間分類。點擊任一通知即可前往該題；關閉 StudyFlow 時不會發送背景推播。</div>`;
   }
   function questionBookEditor(subjectId, book) {
     const editing=!!book; const value=book||{subject:subjectId,name:'',teacherDays:[]};
@@ -394,6 +412,7 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
     const views = {today: todayView, subjects: subjectsView, exams: examsView, stats: statsView, examstats: examStatsView, questions: questionsView, notifications: notificationsView, settings: settingsView};
     root.innerHTML = (views[tab] || todayView)();
     updateNotificationCount();
+    if(tab==='questions' && focusQuestionId){const target=root.querySelector('[data-question-id="'+CSS.escape(focusQuestionId)+'"]');if(target){target.scrollIntoView({behavior:'smooth',block:'center'});focusQuestionId='';}}
   }
 
   function addSubject() {
@@ -557,7 +576,8 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
     else if (action === 'save-question') { const page=$('#questionPage').value.trim(),title=$('#questionTitle').value.trim(),detail=$('#questionDetail').value.trim(),remindAt=$('#questionReminder').value; if(!page||Number(page)<1){alert('請輸入正確頁數。');return;} if(!remindAt){alert('請設定提醒日期與時間。');return;} const bookId=button.dataset.book,book=(db.questionBooks||[]).find(b=>b.id===bookId); const existing=(db.questions||[]).find(q=>q.id===id); if(existing) Object.assign(existing,{page,title,detail,remindAt}); else {db.questions=db.questions||[];db.questions.push({id:makeId(),bookId,subject:book?.subject,page,title,detail,remindAt,createdAt:new Date().toISOString(),done:false,answer:''});} save(); }
     else if (action === 'answer-question') { const q=(db.questions||[]).find(x=>x.id===id); if(q) answerQuestionEditor(q); }
     else if (action === 'confirm-question-done') { const q=(db.questions||[]).find(x=>x.id===id); if(q){q.done=true;q.answer=$('#questionAnswer').value.trim();q.doneAt=new Date().toISOString();save();} }
-    else if (action === 'open-question-from-notice') { const q=(db.questions||[]).find(x=>x.id===id); if(q){questionSubjectId=q.subject;questionBookId=q.bookId;tab='questions';render();} }
+    else if (action === 'notification-filter') { notificationFilter=button.dataset.filter||'today'; render(); }
+    else if (action === 'open-question-from-notice') { const q=(db.questions||[]).find(x=>x.id===id); if(q){questionSubjectId=q.subject;questionBookId=q.bookId;focusQuestionId=q.id;tab='questions';render();} }
     else if (action === 'save-code-settings') saveExamCodeSettings();
     else if (action === 'add-blindspot-draft') { const f=$('#blindspotInput'); const v=f?.value.trim(); if(v){window.__studyflowBlindspots=window.__studyflowBlindspots||[]; if(!window.__studyflowBlindspots.some(x=>x.toLowerCase()===v.toLowerCase()))window.__studyflowBlindspots.push(v); f.value='';renderBlindspotDrafts();} }
     else if (action === 'remove-blindspot-draft') { window.__studyflowBlindspots=(window.__studyflowBlindspots||[]).filter((_,i)=>i!==Number(button.dataset.index));renderBlindspotDrafts(); }
@@ -595,7 +615,7 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
     }
   });
 
-  $('#notificationBtn').addEventListener('click', () => { tab='notifications'; render(); });
+  $('#notificationBtn').addEventListener('click', () => { notificationFilter='today'; tab='notifications'; render(); });
 
   $('#themeBtn').addEventListener('click', () => {
     const isDark = document.documentElement.classList.toggle('dark');
