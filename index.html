@@ -70,6 +70,8 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
 .notification-trigger{position:relative!important;width:42px;height:42px;min-height:42px;padding:0!important;border:1px solid var(--line)!important;border-radius:15px!important;background:var(--card)!important;color:var(--fg)!important;box-shadow:0 2px 8px #00000008;transition:transform .15s ease,background .15s ease}.notification-trigger:active{transform:scale(.94)}.notification-trigger svg{width:20px;height:20px;display:block}.notification-badge{position:absolute;top:-5px;right:-5px;min-width:18px;height:18px;padding:0 5px;border:2px solid var(--page-bg);border-radius:99px;background:#e5484d;color:white;font-size:10px;font-weight:750;line-height:14px;display:flex;align-items:center;justify-content:center}.notification-badge:empty,.notification-badge[data-count="0"]{display:none}.notification-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:18px 2px 14px}.notification-title{display:flex;align-items:center;gap:10px}.notification-title-icon{width:38px;height:38px;border-radius:13px;background:var(--soft);display:grid;place-items:center}.notification-title-icon svg{width:19px;height:19px}.notification-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:5px;background:var(--soft);border-radius:15px;margin-bottom:13px}.notification-tabs button{min-height:38px;padding:7px 5px;border-radius:11px;background:transparent;color:var(--muted);font-size:12px;font-weight:650}.notification-tabs button.active{background:var(--card);color:var(--fg);box-shadow:0 1px 5px #00000012}.notification-card{width:100%;display:flex;align-items:flex-start;gap:11px;text-align:left;padding:14px 12px;margin:0 0 8px;border:1px solid var(--line);border-radius:15px;background:var(--card);color:var(--fg);min-height:unset;box-shadow:0 2px 8px #00000006}.notification-card:last-child{margin-bottom:0}.notification-card:active{transform:scale(.99)}.notification-card-dot{width:8px;height:8px;flex:0 0 8px;margin-top:6px;border-radius:50%;background:#4388df}.notification-card-dot.past{background:#e29a43}.notification-card-dot.done{background:#36a477}.notification-card-main{flex:1;min-width:0}.notification-card-main strong{display:block;font-size:14px;line-height:1.45}.notification-card-main .muted{display:block;margin-top:4px;font-size:12px;line-height:1.5}.notification-card-arrow{color:var(--muted);font-size:19px;line-height:1}.notification-empty{padding:34px 16px;text-align:center;color:var(--muted);font-size:13px}.notification-empty svg{width:28px;height:28px;margin-bottom:9px;opacity:.55}.notification-footnote{padding:4px 5px 12px;font-size:11px;line-height:1.6;color:var(--muted)}.question-focus{background:color-mix(in srgb,#4388df 9%,var(--card));border-radius:12px;padding:8px 10px;outline:1px solid color-mix(in srgb,#4388df 32%,transparent)}
 .stats-switch{display:flex;gap:4px;padding:4px;background:var(--soft);border-radius:14px;margin:10px 0}.stats-switch button{flex:1;min-height:36px;padding:7px 5px;background:transparent;color:var(--muted);font-size:12px;border-radius:10px}.stats-switch button.active{background:var(--card);color:var(--fg);box-shadow:0 1px 5px #0002}.learning-bars{height:166px;display:flex;align-items:stretch;gap:7px;padding:12px 2px 0;border-bottom:1px solid var(--line)}.learning-bar-wrap{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:7px}.learning-bar{width:100%;max-width:34px;min-height:3px;height:auto;flex:0 0 auto;line-height:0;border-radius:8px 8px 3px 3px;background:#527fc7;border:0;padding:0;display:block}.learning-bar.selected{background:#8db5ff;box-shadow:0 0 0 2px color-mix(in srgb,#8db5ff 28%,transparent)}.learning-bar-label{font-size:10px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}.learning-bars.monthly-bars{gap:5px;padding-left:0;padding-right:0;height:174px}.monthly-bars .learning-bar-wrap{gap:5px}.monthly-bars .learning-bar{max-width:22px;border-radius:6px 6px 3px 3px}.monthly-bars .learning-bar-label{font-size:10px;letter-spacing:0;line-height:1.2;min-width:0}.learning-bars.daily-bars{gap:10px}.daily-bars .learning-bar{max-width:38px}.learning-bars button{touch-action:manipulation}.stats-back{margin-bottom:12px}.timer-banner{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--soft);border-radius:14px;padding:11px 12px;margin-bottom:12px}.timer-banner strong{font-variant-numeric:tabular-nums}.timer-button{font-size:11px;padding:7px 8px;min-height:32px}
 
+.lesson-review-card{padding:12px 0;border-bottom:1px solid var(--line)}.lesson-review-card:last-of-type{border-bottom:0}.lesson-review-units{padding:5px 0 0 2px}.lesson-review-units .unit-choice{padding:7px 0}.lesson-review-units input{width:20px;min-height:20px}
+.exam-suggestion-card{padding:12px 0;border-bottom:1px solid var(--line)}.exam-suggestion-card:last-child{border-bottom:0}.exam-suggestion-units{display:grid;gap:5px;padding:10px 2px 0}.exam-suggestion-card .bar{margin-top:7px}
 </style>
 </head>
 <body>
@@ -96,7 +98,7 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
   'use strict';
   const KEY = 'studyflow_v1';
   const THEME_KEY = 'studyflow_theme';
-  const EMPTY_DB = () => ({subjects: [], units: [], tasks: [], exams: [], examUnits: [], rests: [], testRecords: [], questionBooks: [], questions: [], studySessions: [], activeTimer: null});
+  const EMPTY_DB = () => ({subjects: [], units: [], tasks: [], exams: [], examUnits: [], rests: [], testRecords: [], questionBooks: [], questions: [], studySessions: [], lessons: [], activeTimer: null});
   let db = EMPTY_DB();
   let tab = 'today';
 
@@ -123,6 +125,7 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
       testRecords: Array.isArray(source.testRecords) ? source.testRecords : [],
       questionBooks: Array.isArray(source.questionBooks) ? source.questionBooks : [],
       questions: Array.isArray(source.questions) ? source.questions : [],
+      lessons: Array.isArray(source.lessons) ? source.lessons : [],
       studySessions: Array.isArray(source.studySessions) ? source.studySessions : [],
       activeTimer: source.activeTimer && typeof source.activeTimer === 'object' ? source.activeTimer : null,
       examCodeSettings: source.examCodeSettings && typeof source.examCodeSettings === 'object' ? source.examCodeSettings : {}
@@ -169,6 +172,62 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
     return `<div class="rest-chip"><span>休息 · ${Number(rest.minutes)} 分鐘</span><button class="ghost danger iconbtn" type="button" data-action="delete-rest" data-id="${esc(rest.id)}">移除</button></div>`;
   }
 
+  function nextClassDate(subject, afterDate) {
+    const days = Array.isArray(subject.classDays) ? subject.classDays : [];
+    if (!days.length) return '';
+    const base = new Date((afterDate || localDate()) + 'T12:00:00');
+    for (let offset=1; offset<=14; offset++) {
+      const d = new Date(base); d.setDate(base.getDate()+offset);
+      const weekday = d.getDay() === 0 ? 7 : d.getDay();
+      if (days.includes(weekday)) return localDateFrom(d) + 'T' + (subject.classTime || '19:00');
+    }
+    return '';
+  }
+  function examSuggestionMarkup() {
+    const today=localDate();
+    const upcoming=(db.exams||[]).filter(e=>e.date && e.date>=today).sort((a,b)=>a.date.localeCompare(b.date));
+    const cards=upcoming.map(exam=>{
+      const days=Math.ceil((new Date(exam.date+'T00:00:00')-new Date(today+'T00:00:00'))/86400000);
+      const scope=(db.examUnits||[]).filter(x=>x.exam===exam.id).map(x=>db.units.find(u=>u.id===x.unit)).filter(Boolean);
+      const pending=scope.filter(u=>!u.done);
+      if(!pending.length && days>2) return '';
+      const dueLabel=days===0?'今天考試':days===1?'明天考試':days===2?'後天考試':`${days} 天後考試`;
+      const tone=days<=1?'考前提醒':days===2?'開始複習':'準備進度';
+      return `<div class="exam-suggestion-card"><div class="row"><div><strong>${esc(exam.name)}</strong><div class="muted">${esc(exam.date)} · ${tone}</div></div><span class="pill">${dueLabel}</span></div><div class="row" style="margin-top:9px"><span class="muted">尚未完成 ${pending.length} / ${scope.length} 項</span><strong>${percent(scope.length-pending.length,scope.length)}%</strong></div><div class="bar"><span style="width:${percent(scope.length-pending.length,scope.length)}%"></span></div>${pending.length?`<div class="exam-suggestion-units">${pending.slice(0,5).map(u=>`<div class="muted">· ${esc(subjectName(u.subject))}｜${esc(u.name)}</div>`).join('')}${pending.length>5?`<div class="muted">還有 ${pending.length-5} 項範圍</div>`:''}</div>`:'<div class="formhint">考試範圍已完成，做得很好！</div>'}</div>`;
+    }).filter(Boolean).join('');
+    return `<div class="sectionhead"><h2>讀書建議</h2><span class="muted">依考試進度整理</span></div><div class="panel">${cards||'<div class="empty">目前沒有需要安排的考試複習。新增考試並設定範圍後，這裡會自動整理建議。</div>'}</div>`;
+  }
+
+  function lessonReviewMarkup() {
+    const today = localDate();
+    const pending = [];
+    (db.lessons || []).forEach(lesson => {
+      const subject = db.subjects.find(x=>x.id===lesson.subject);
+      if (!subject) return;
+      const nextAt = lesson.nextClassAt || nextClassDate(subject, lesson.date || today);
+      if (!nextAt || nextAt.slice(0,10) < today) return;
+      const units = (lesson.unitIds || []).map(id=>db.units.find(u=>u.id===id)).filter(u=>u && !u.done);
+      if (units.length) pending.push({lesson,subject,nextAt,units});
+    });
+    const cards = pending.sort((a,b)=>a.nextAt.localeCompare(b.nextAt)).map(({lesson,subject,nextAt,units})=>{
+      const days=Math.max(0,Math.ceil((new Date(nextAt.slice(0,10)+'T00:00:00')-new Date(today+'T00:00:00'))/86400000));
+      return `<div class="lesson-review-card"><div class="row"><div><strong>${esc(subject.name)} · 課後複習</strong><div class="muted">上課：${esc(lesson.date)} · 下次：${esc(nextAt.replace('T',' '))}</div></div><span class="pill">${days===0?'今天上課':days+' 天後上課'}</span></div><div class="lesson-review-units">${units.map(u=>`<label class="unit-choice"><input type="checkbox" class="check" data-action="toggle-unit" data-id="${esc(u.id)}"><span>${esc(u.name)}</span></label>`).join('')}</div></div>`;
+    }).join('');
+    return `<div class="sectionhead"><h2>課程與複習</h2><span class="muted">下次上課前</span></div><div class="panel">${cards || '<div class="empty">目前沒有待複習的上課內容。到「科目」記錄今天教過的內容，就會自動整理在這裡。</div>'}<div class="actions"><button class="secondary" type="button" data-action="add-lesson">＋ 記錄今天上課內容</button></div></div>`;
+  }
+  function lessonEditor(subjectId) {
+    const subject = db.subjects.find(x=>x.id===subjectId) || db.subjects[0];
+    if (!subject) { alert('請先新增科目。'); return; }
+    const units = db.units.filter(u=>u.subject===subject.id);
+    const defaultNext = nextClassDate(subject, localDate());
+    $('#app').insertAdjacentHTML('beforeend', `<div class="modal-backdrop" data-action="modal-close"><div class="task-modal" role="dialog" aria-modal="true"><div class="row"><div><div class="muted">課程紀錄</div><h2>今天上課教了什麼？</h2></div><button class="ghost" type="button" data-action="cancel-task">取消</button></div><label for="lessonSubject">科目</label><select id="lessonSubject">${db.subjects.map(x=>`<option value="${esc(x.id)}" ${x.id===subject.id?'selected':''}>${esc(x.name)}</option>`).join('')}</select><label for="lessonDate">上課日期</label><input id="lessonDate" type="date" value="${localDate()}"><label>選擇今天教過的既有單元（可複選）</label><div id="lessonUnitChoices">${units.map(u=>`<label class="unit-choice"><input type="checkbox" name="lessonUnit" value="${esc(u.id)}"><span>${esc(u.name)}</span></label>`).join('') || '<div class="formhint">這個科目還沒有單元，也可以直接在下方新增內容。</div>'}</div><label for="lessonCustom">自行新增上課範圍（每行一項）</label><textarea id="lessonCustom" rows="3" placeholder="例如：二次函數圖形\n課本第 42–45 頁"></textarea><label for="lessonNextClass">這次課程的下次上課時間（選填）</label><input id="lessonNextClass" class="datetime-center" type="datetime-local" value="${esc(defaultNext)}"><div class="formhint">留空時會依照科目的固定上課時間推算；單次修改不會改動固定課表。</div><div class="actions"><button class="primary-action" type="button" data-action="save-lesson" data-subject="${esc(subject.id)}">儲存課程並安排複習</button></div></div></div>`);
+  }
+  function classScheduleEditor(subjectId) {
+    const subject=db.subjects.find(x=>x.id===subjectId); if(!subject)return;
+    const days=['一','二','三','四','五','六','日'];
+    $('#app').insertAdjacentHTML('beforeend', `<div class="modal-backdrop" data-action="modal-close"><div class="task-modal" role="dialog" aria-modal="true"><div class="row"><div><div class="muted">固定課表</div><h2>${esc(subject.name)} 上課時間</h2></div><button class="ghost" type="button" data-action="cancel-task">取消</button></div><label>每週上課日（可複選）</label><div class="weekday-grid">${days.map((d,i)=>`<label><input type="checkbox" name="classDay" value="${i+1}" ${(subject.classDays||[]).includes(i+1)?'checked':''}><span class="muted">${d}</span></label>`).join('')}</div><label for="classTime">預設上課時間</label><input id="classTime" type="time" class="datetime-center" value="${esc(subject.classTime||'19:00')}"><div class="formhint">這是科目的預設課表；記錄單次課程時仍可另外指定下一次上課時間。</div><div class="actions"><button class="primary-action" type="button" data-action="save-class-schedule" data-id="${esc(subject.id)}">儲存固定課表</button></div></div></div>`);
+  }
+
   function todayView() {
     const tasks = db.tasks.filter(t => t.date === localDate()).sort((a,b) => (a.time || '99:99').localeCompare(b.time || '99:99'));
     const done = tasks.filter(t => t.done).length;
@@ -186,6 +245,8 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
       <div class="sectionhead"><h2>今日任務</h2><div class="head-actions"><button class="secondary" type="button" data-action="add-rest">＋ 新增休息</button><button type="button" data-action="add-task">＋ 新增</button></div></div>
       ${open.length || restsWithoutAnchor.length ? `<div class="panel">${schedule}${restsWithoutAnchor.map(restRow).join('')}</div>` : `<div class="panel empty">今天還沒有待完成任務，新增一項開始吧。</div>`}
       ${done ? `<div class="sectionhead"><h2>已完成</h2><span class="pill">${done}</span></div><div class="panel">${tasks.filter(t => t.done).map(taskRow).join('')}</div>` : ''}
+      ${examSuggestionMarkup()}
+      ${lessonReviewMarkup()}
       <div class="sectionhead"><h2>快速新增任務</h2></div><div class="panel"><input id="quickTask" placeholder="例如：完成英文單字 20 個"><div class="actions"><button type="button" data-action="quick-add">加入今日任務</button></div></div>`;
   }
 
@@ -212,7 +273,7 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
       const unitRow = (unit, completed=false) => { const origins=(unit.sourceExamIds|| (unit.sourceExamId?[unit.sourceExamId]:[])).map(id=>db.testRecords?.find(r=>r.id===id)).filter(Boolean); const sourceText=origins.length?`<small style="color:var(--muted);opacity:.72">來源：${origins.map(r=>esc(r.type+' '+r.date)).join('、')}</small>`:''; return `<div class="item"><input class="check" type="checkbox" data-action="toggle-unit" data-id="${esc(unit.id)}" ${unit.done ? 'checked' : ''} aria-label="完成單元"><div class="grow ${completed ? 'done-name' : ''}">${esc(unit.name)}${sourceText}</div><div class="item-actions">${completed ? '' : `<button class="ghost" type="button" data-action="make-task" data-id="${esc(unit.id)}">排入今日</button>`}<button class="ghost iconbtn" type="button" data-action="edit-unit" data-id="${esc(unit.id)}">✏️</button><button class="ghost danger iconbtn" type="button" data-action="delete-unit" data-id="${esc(unit.id)}">🗑️</button></div></div>`; };
       return `<div class="panel"><div class="row"><div><h2>${esc(subject.name)}</h2><div class="muted">${done}/${units.length} 個單元完成</div></div><button class="secondary" type="button" data-action="add-unit" data-id="${esc(subject.id)}">＋ 單元</button></div>
         <div class="bar"><span style="width:${percent(done, units.length)}%"></span></div>
-        <div class="item-actions" style="margin-top:10px"><button class="secondary iconbtn" type="button" data-action="edit-subject" data-id="${esc(subject.id)}">✏️ 修改科目</button><button class="ghost danger iconbtn" type="button" data-action="delete-subject" data-id="${esc(subject.id)}">🗑️ 刪除科目</button></div>
+        <div class="item-actions" style="margin-top:10px;flex-wrap:wrap"><button class="secondary iconbtn" type="button" data-action="add-lesson" data-id="${esc(subject.id)}">＋ 記錄上課</button><button class="ghost iconbtn" type="button" data-action="edit-class-schedule" data-id="${esc(subject.id)}">設定上課時間</button><button class="ghost iconbtn" type="button" data-action="edit-subject" data-id="${esc(subject.id)}">✏️ 修改科目</button><button class="ghost danger iconbtn" type="button" data-action="delete-subject" data-id="${esc(subject.id)}">🗑️ 刪除科目</button></div>
         ${activeUnits.length ? activeUnits.map(unit => unitRow(unit)).join('') : (units.length ? '<div class="empty">這科的單元都完成了！</div>' : '<div class="empty">尚未新增單元</div>')}
         ${completedUnits.length ? `<details class="completed-list"><summary>已完成單元（${completedUnits.length}）</summary>${completedUnits.map(unit => unitRow(unit, true)).join('')}</details>` : ''}</div>`;
     }).join('');
@@ -229,7 +290,8 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
         <div class="actions"><button class="secondary" type="button" data-action="choose-exam-units" data-id="${esc(exam.id)}">選取考試範圍</button></div></div>`;
     }).join('');
     const subjectOptions = db.subjects.map(x => `<option value="${esc(x.id)}">${esc(x.name)}</option>`).join('');
-    return `<div class="panel"><h2>新增考試</h2><div class="fieldgrid"><div><label for="examName">考試名稱</label><input id="examName" placeholder="例如：第一次段考"></div><div><label for="examDate">考試日期</label><input id="examDate" type="date" value="${localDate()}"></div><div><label for="examSubject">科目</label><select id="examSubject"><option value="">選擇科目</option>${subjectOptions}</select></div><div class="formhint">新增後可按「選取考試範圍」勾選單元。</div><button type="button" data-action="add-exam">＋ 建立考試</button></div></div>
+    return `<div class="panel"><h2>新增考試</h2><div class="fieldgrid"><div><label for="examName">考試名稱</label><input id="examName" placeholder="例如：第一次段考"></div><div><label for="examDate">考試日期</label><input id="examDate" type="date" value="${localDate()}"></div><div><label for="examSubject">科目</label><select id="examSubject"><option value="">選擇科目</option>${subjectOptions}</select></div><div><label for="examCustomUnits">自行新增考試範圍（每行一項，可留空）</label><textarea id="examCustomUnits" rows="3" style="width:100%;border:1px solid var(--line);border-radius:11px;padding:12px;background:var(--bg);color:var(--fg)" placeholder="例如：課本第 3 章
+老師補充講義第 2 頁"></textarea><div class="formhint">新增的範圍會自動加入該科目的單元，也會納入這次考試。</div></div><div class="formhint">也可以在建立後選取其他既有單元。</div><button type="button" data-action="add-exam">＋ 建立考試</button></div></div>
       <div class="sectionhead"><h2>我的考試</h2></div>${cards || '<div class="panel empty">目前沒有考試，先在上方新增一個吧。</div>'}`;
   }
 
@@ -386,8 +448,56 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
   }
   function localDateFrom(d) { return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
   function dateTimeLabel(value) { if(!value) return '未設定'; const d=new Date(value); if(Number.isNaN(d.getTime())) return value; return `${d.getFullYear()}/${d.getMonth()+1}/${d.getDate()} ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`; }
+  function collectNotificationItems() {
+    const today = localDate();
+    const twoDays = new Date(); twoDays.setHours(0,0,0,0); twoDays.setDate(twoDays.getDate()+2);
+    const limitDate = localDateFrom(twoDays);
+    const items = [];
+    (db.questions||[]).forEach(q => {
+      if (!q.remindAt) return;
+      const date = String(q.remindAt).slice(0,10);
+      const book = (db.questionBooks||[]).find(b=>b.id===q.bookId);
+      items.push({kind:'question', id:q.id, date, time:q.remindAt, done:!!q.done,
+        title:`${subjectName(q.subject)}・${book?.name||'書本已移除'}｜第 ${q.page} 頁`,
+        detail:q.title||'待問問題', meta:q.done?'完成：'+dateTimeLabel(q.doneAt):'提醒：'+dateTimeLabel(q.remindAt),
+        action:'open-question-from-notice'});
+    });
+    (db.exams||[]).forEach(exam => {
+      if (!exam.date) return;
+      const scope=(db.examUnits||[]).filter(x=>x.exam===exam.id).map(x=>db.units.find(u=>u.id===x.unit)).filter(Boolean);
+      if (!scope.length) return;
+      const pending=scope.filter(u=>!u.done);
+      const done=pending.length===0;
+      if (done) {
+        items.push({kind:'exam',id:exam.id,date:exam.date,time:exam.date+'T23:59',done:true,title:`${exam.name}｜考試範圍`,detail:'考試範圍已全部完成',meta:`考試日期：${exam.date} · 共 ${scope.length} 項`,action:'open-notice-exam'});
+      } else if (exam.date < today) {
+        items.push({kind:'exam',id:exam.id,date:exam.date,time:exam.date+'T00:00',done:false,title:`${exam.name}｜考試範圍`,detail:`考試已過，仍有 ${pending.length} 項未完成`,meta:`考試日期：${exam.date}`,action:'open-notice-exam'});
+      } else if (exam.date <= limitDate) {
+        const days=Math.round((new Date(exam.date+'T00:00:00')-new Date(today+'T00:00:00'))/86400000);
+        const label=days===0?'今天考試':days===1?'明天考試':'後天考試';
+        items.push({kind:'exam',id:exam.id,date:today,time:today+'T08:00',done:false,title:`${exam.name}｜${label}`,detail:`還有 ${pending.length} / ${scope.length} 項範圍未完成`,meta:`考試日期：${exam.date}`,action:'open-notice-exam'});
+      }
+    });
+    (db.lessons||[]).forEach(lesson => {
+      const subject=db.subjects.find(x=>x.id===lesson.subject);
+      const nextAt=lesson.nextClassAt||(subject?nextClassDate(subject,lesson.date||today):'');
+      if (!nextAt) return;
+      const date=String(nextAt).slice(0,10);
+      const units=(lesson.unitIds||[]).map(id=>db.units.find(u=>u.id===id)).filter(Boolean);
+      if (!units.length) return;
+      const pending=units.filter(u=>!u.done);
+      if (!pending.length) {
+        items.push({kind:'lesson',id:lesson.id,date,time:date+'T23:59',done:true,title:`${subject?.name||'科目'}｜課後複習`,detail:'這次上課內容已複習完成',meta:`下次上課：${dateTimeLabel(nextAt)}`,action:'open-notice-lesson'});
+      } else if (date < today) {
+        items.push({kind:'lesson',id:lesson.id,date,time:nextAt,done:false,title:`${subject?.name||'科目'}｜課後複習`,detail:`仍有 ${pending.length} 項內容尚未複習`,meta:`原定下次上課：${dateTimeLabel(nextAt)}`,action:'open-notice-lesson'});
+      } else if (date <= limitDate) {
+        items.push({kind:'lesson',id:lesson.id,date,time:nextAt,done:false,title:`${subject?.name||'科目'}｜課後複習`,detail:`下次上課前還有 ${pending.length} 項待複習`,meta:`下次上課：${dateTimeLabel(nextAt)}`,action:'open-notice-lesson'});
+      }
+    });
+    return items;
+  }
   function updateNotificationCount() {
-    const count=(db.questions||[]).filter(q=>!q.done && q.remindAt && q.remindAt.slice(0,10)<=localDate()).length;
+    const soon=new Date(); soon.setHours(0,0,0,0); soon.setDate(soon.getDate()+2); const count=collectNotificationItems().filter(x=>!x.done && x.date<=localDateFrom(soon)).length;
     const el=$('#notificationCount'); if(el){el.textContent=count>99?'99+':String(count);el.dataset.count=String(count);el.setAttribute('aria-label',count+' 個今日或逾期提醒');}
   }
   function questionsView() {
@@ -413,25 +523,24 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
     return `<div class="sectionhead"><h2>待問問題</h2></div><div class="panel"><p class="muted">依科目整理書本與需要向老師詢問的問題。</p>${cards}</div>`;
   }
   function notificationsView() {
-    const all=(db.questions||[]).filter(q=>q.remindAt).slice().sort((a,b)=>String(a.remindAt).localeCompare(String(b.remindAt)));
-    const pending=all.filter(q=>!q.done);
-    const today=pending.filter(q=>q.remindAt.slice(0,10)===localDate());
-    const past=pending.filter(q=>q.remindAt.slice(0,10)<localDate());
-    const completed=all.filter(q=>q.done).sort((a,b)=>String(b.doneAt||'').localeCompare(String(a.doneAt||'')));
+    const all=collectNotificationItems();
+    const today=all.filter(x=>!x.done && x.date>=localDate() && x.date<=localDateFrom(new Date(new Date().setDate(new Date().getDate()+2)))).sort((a,b)=>String(a.time).localeCompare(String(b.time)));
+    const past=all.filter(x=>!x.done && x.date<localDate()).sort((a,b)=>String(b.time).localeCompare(String(a.time)));
+    const completed=all.filter(x=>x.done).sort((a,b)=>String(b.time).localeCompare(String(a.time)));
     const groups={today,past,completed};
     const active=groups[notificationFilter]||today;
-    const labels={today:'當天',past:'已過去',completed:'已完成'};
-    const row=q=>{
-      const book=(db.questionBooks||[]).find(b=>b.id===q.bookId);
-      const status=q.done?'已詢問':(q.remindAt.slice(0,10)<localDate()?'逾期':'待詢問');
-      const dot=q.done?'done':(status==='逾期'?'past':'');
-      return `<button class="notification-card" type="button" data-action="open-question-from-notice" data-id="${esc(q.id)}"><span class="notification-card-dot ${dot}"></span><span class="notification-card-main"><strong>${esc(subjectName(q.subject))}・${esc(book?.name||'書本已移除')}｜第 ${esc(q.page)} 頁</strong><span class="muted">${esc(q.title||'待問問題')}${q.done?' · 已完成詢問':''}</span><span class="muted">${q.done?'完成：'+esc(dateTimeLabel(q.doneAt)): '提醒：'+esc(dateTimeLabel(q.remindAt))}</span></span><span class="notification-card-arrow">›</span></button>`;
+    const kindLabel={question:'待問問題',exam:'考試提醒',lesson:'課後複習'};
+    const row=x=>{
+      const dot=x.done?'done':(notificationFilter==='past'?'past':'');
+      return `<button class="notification-card" type="button" data-action="${x.action}" data-id="${esc(x.id)}"><span class="notification-card-dot ${dot}"></span><span class="notification-card-main"><strong>${esc(x.title)}</strong><span class="muted">${esc(kindLabel[x.kind])} · ${esc(x.detail)}</span><span class="muted">${esc(x.meta)}</span></span><span class="notification-card-arrow">›</span></button>`;
     };
-    const empty=`<div class="notification-empty"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg><div>${notificationFilter==='today'?'今天沒有需要提醒的問題。':notificationFilter==='past'?'目前沒有逾期問題。':'還沒有已完成的詢問紀錄。'}</div></div>`;
-    return `<div class="notification-head"><div class="notification-title"><span class="notification-title-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg></span><div><h2 style="margin:0">通知中心</h2><div class="muted">待問問題的提醒與紀錄</div></div></div><span class="pill">${pending.length} 個待處理</span></div>
-      <div class="notification-tabs"><button type="button" data-action="notification-filter" data-filter="today" class="${notificationFilter==='today'?'active':''}">當天 ${today.length}</button><button type="button" data-action="notification-filter" data-filter="past" class="${notificationFilter==='past'?'active':''}">已過去 ${past.length}</button><button type="button" data-action="notification-filter" data-filter="completed" class="${notificationFilter==='completed'?'active':''}">已完成 ${completed.length}</button></div>
+    const emptyText=notificationFilter==='today'?'目前沒有需要處理的考試、複習或待問問題。':notificationFilter==='past'?'目前沒有逾期提醒。':'還沒有已完成的提醒紀錄。';
+    const empty=`<div class="notification-empty"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg><div>${emptyText}</div></div>`;
+    const pending=today.length+past.length;
+    return `<div class="notification-head"><div class="notification-title"><span class="notification-title-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg></span><div><h2 style="margin:0">通知中心</h2><div class="muted">考試、課後複習與待問問題</div></div></div><span class="pill">${pending} 個待處理</span></div>
+      <div class="notification-tabs"><button type="button" data-action="notification-filter" data-filter="today" class="${notificationFilter==='today'?'active':''}">近期 ${today.length}</button><button type="button" data-action="notification-filter" data-filter="past" class="${notificationFilter==='past'?'active':''}">已逾期 ${past.length}</button><button type="button" data-action="notification-filter" data-filter="completed" class="${notificationFilter==='completed'?'active':''}">已完成 ${completed.length}</button></div>
       <div class="panel" style="padding:5px 12px">${active.map(row).join('')||empty}</div>
-      <div class="notification-footnote">通知會依照每道問題設定的提醒日期與時間分類。點擊任一通知即可前往該題；關閉 StudyFlow 時不會發送背景推播。</div>`;
+      <div class="notification-footnote">考試會在考前 2 天、1 天及當天提醒；課後複習會在下次上課前 2 天內出現；待問問題依照自訂時間提醒。這些是 App 內提醒，關閉 StudyFlow 時不會發送背景推播。</div>`;
   }
   function questionBookEditor(subjectId, book) {
     const editing=!!book; const value=book||{subject:subjectId,name:'',teacherDays:[]};
@@ -510,8 +619,12 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
     const name = nameField && nameField.value.trim();
     const subjectId = subjectField ? subjectField.value : ''; 
     if (!name) { alert('請輸入考試名稱。'); return; }
+    const customField=$('#examCustomUnits');
+    const custom=(customField?.value||'').split(/\n+/).map(x=>x.trim()).filter(Boolean);
+    if(custom.length && !subjectId){alert('要新增自訂考試範圍，請先選擇科目。');return;}
     const examId = makeId();
     db.exams.push({id:examId, name, date:dateField ? dateField.value : '', subject:subjectId});
+    custom.forEach(unitName=>{let unit=db.units.find(u=>u.subject===subjectId&&u.name.toLowerCase()===unitName.toLowerCase());if(!unit){unit={id:makeId(),subject:subjectId,name:unitName,done:false,fromExam:true};db.units.push(unit);}db.examUnits.push({exam:examId,unit:unit.id});});
     save();
     if (subjectId) chooseExamUnits(examId, subjectId);
   }
@@ -600,6 +713,8 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
     else if (action === 'stop-timer') { const active=db.activeTimer; if(active){const endedAt=Date.now(); const durationMs=Math.max(0,endedAt-active.startedAt); if(durationMs>=1000){db.studySessions=db.studySessions||[];db.studySessions.push({id:makeId(),taskId:active.taskId||'',taskTitle:active.taskTitle||'自主學習',subject:active.subject||'',startedAt:new Date(active.startedAt).toISOString(),endedAt:new Date(endedAt).toISOString(),date:dateKey(new Date(active.startedAt)),durationMs});} db.activeTimer=null; save();} }
     else if (action === 'add-subject') addSubject();
     else if (action === 'add-unit') addUnit(id);
+    else if (action === 'add-lesson') lessonEditor(id || '');
+    else if (action === 'edit-class-schedule') classScheduleEditor(id);
     else if (action === 'add-task') addTask();
     else if (action === 'quick-add') quickAdd();
     else if (action === 'add-rest') restEditor(id || '');
@@ -622,6 +737,8 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
       save();
     }
     else if (action === 'add-exam') addExam();
+    else if (action === 'save-class-schedule') { const subject=db.subjects.find(x=>x.id===id); if(subject){subject.classDays=[...$('#app').querySelectorAll('input[name=classDay]:checked')].map(x=>Number(x.value));subject.classTime=$('#classTime').value||'19:00';save();} }
+    else if (action === 'save-lesson') { const subjectId=$('#lessonSubject').value, date=$('#lessonDate').value||localDate(), nextClassAt=$('#lessonNextClass').value; const unitIds=[...$('#app').querySelectorAll('input[name=lessonUnit]:checked')].map(x=>x.value); const custom=$('#lessonCustom').value.split(/\n+/).map(x=>x.trim()).filter(Boolean); custom.forEach(name=>{let u=db.units.find(x=>x.subject===subjectId&&x.name.toLowerCase()===name.toLowerCase());if(!u){u={id:makeId(),subject:subjectId,name,done:false,fromLesson:true};db.units.push(u);}unitIds.push(u.id);}); if(!unitIds.length){alert('請至少選一個單元或新增一項上課內容。');return;} db.lessons=db.lessons||[];db.lessons.push({id:makeId(),subject:subjectId,date,unitIds:[...new Set(unitIds)],nextClassAt:nextClassAt||''});save(); }
     else if (action === 'add-test-record') testRecordEditor();
     else if (action === 'open-question-subject') { questionSubjectId=id; questionBookId=''; tab='questions'; render(); }
     else if (action === 'back-question-subjects') { questionSubjectId=''; questionBookId=''; render(); }
@@ -638,6 +755,8 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
     else if (action === 'confirm-question-done') { const q=(db.questions||[]).find(x=>x.id===id); if(q){q.done=true;q.answer=$('#questionAnswer').value.trim();q.doneAt=new Date().toISOString();save();} }
     else if (action === 'notification-filter') { notificationFilter=button.dataset.filter||'today'; render(); }
     else if (action === 'open-question-from-notice') { const q=(db.questions||[]).find(x=>x.id===id); if(q){questionSubjectId=q.subject;questionBookId=q.bookId;focusQuestionId=q.id;tab='questions';render();} }
+    else if (action === 'open-notice-exam') { tab='exams'; render(); }
+    else if (action === 'open-notice-lesson') { tab='subjects'; render(); }
     else if (action === 'save-code-settings') saveExamCodeSettings();
     else if (action === 'add-blindspot-draft') { const f=$('#blindspotInput'); const v=f?.value.trim(); if(v){window.__studyflowBlindspots=window.__studyflowBlindspots||[]; if(!window.__studyflowBlindspots.some(x=>x.toLowerCase()===v.toLowerCase()))window.__studyflowBlindspots.push(v); f.value='';renderBlindspotDrafts();} }
     else if (action === 'remove-blindspot-draft') { window.__studyflowBlindspots=(window.__studyflowBlindspots||[]).filter((_,i)=>i!==Number(button.dataset.index));renderBlindspotDrafts(); }
@@ -660,6 +779,7 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
 
   $('#app').addEventListener('change', event => {
     const input = event.target;
+    if(input.id==='lessonSubject'){const holder=$('#lessonUnitChoices');const units=db.units.filter(u=>u.subject===input.value);if(holder)holder.innerHTML=units.map(u=>`<label class="unit-choice"><input type="checkbox" name="lessonUnit" value="${esc(u.id)}"><span>${esc(u.name)}</span></label>`).join('')||'<div class="formhint">這個科目還沒有單元，也可以直接在下方新增內容。</div>';const saveBtn=$('[data-action=save-lesson]');if(saveBtn)saveBtn.dataset.subject=input.value;const subject=db.subjects.find(x=>x.id===input.value);const next=$('#lessonNextClass');if(next)next.value=nextClassDate(subject, $('#lessonDate')?.value||localDate());return;}
     if(input.id==='statsSubject'){statsSubject=input.value;statsDetail=null;render();return;}
     if(input.id==='examStatsSubject'){ const selected=input.value; render(); const next=$('#examStatsSubject'); if(next) next.value=selected; return; }
     const action = input.dataset.action;
