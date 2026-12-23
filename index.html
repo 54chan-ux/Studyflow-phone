@@ -98,6 +98,11 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
 .schedule-custom-name{margin-top:8px}
 @media(max-width:390px){.period-row{grid-template-columns:76px minmax(0,1fr);gap:7px}.week-overview{gap:3px}.week-column{grid-template-rows:32px repeat(8,43px);gap:3px}.week-mini-slot{height:43px;min-height:43px;border-radius:7px;padding:2px 1px}.week-mini-slot strong{font-size:8px}.week-column-head{font-size:10px}}
 
+
+/* Shared time-scale weekly view */
+.week-time-axis{position:relative;padding-left:0}.week-time-labels{position:absolute;left:0;top:43px;bottom:25px;width:0;z-index:2;pointer-events:none}.week-time-labels span{position:absolute;left:0;transform:translateY(-50%);font-size:8px;color:var(--muted);background:var(--page-bg);padding-right:2px}.week-time-overview{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;min-height:810px}.week-time-column{min-width:0;position:relative}.week-time-column.today .week-column-head{background:color-mix(in srgb,#4388df 15%,var(--soft));color:#3976bd}.week-time-column .week-column-head{width:100%;height:34px;padding:2px 0!important;border:0!important}.week-time-track{height:810px;position:relative;border-left:1px solid var(--line);background:repeating-linear-gradient(to bottom,transparent 0,transparent 119px,var(--line) 120px,transparent 121px)}.week-time-card{position:absolute;left:2px;right:2px;min-height:22px!important;padding:3px 1px!important;border:1px solid #e2e5e9!important;border-radius:7px!important;background:#f0f1f3!important;color:#505965!important;font-size:9px!important;line-height:1.2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;overflow:hidden;white-space:normal;overflow-wrap:anywhere}.week-time-card strong{font-size:9px;line-height:1.2;max-height:2.4em;overflow:hidden}.week-time-card small{font-size:8px;color:inherit;opacity:.75}.week-add-day{width:100%;min-height:25px!important;margin-top:4px;padding:3px!important;background:var(--soft)!important;color:var(--muted)!important;font-size:10px!important;border-radius:7px!important}
+:root.dark .week-time-card{background:#292d33!important;border-color:#3a3f46!important;color:#c5ccd5!important}
+
 /* Weekly timetable: quiet iOS-like layout */
 .week-strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:4px 0 14px}.week-day{min-width:0;padding:9px 2px!important;border-radius:13px!important;background:var(--card)!important;color:var(--muted)!important;border:1px solid var(--line)!important;display:flex;flex-direction:column;gap:4px;font-size:11px}.week-day strong{font-size:15px;color:var(--fg)}.week-day.active{background:var(--fg)!important;color:var(--bg)!important;border-color:var(--fg)!important}.week-day.active strong{color:var(--bg)}.schedule-card{width:100%;text-align:left;background:transparent!important;color:var(--fg)!important;border:0!important;border-radius:0!important;min-height:66px;display:flex;align-items:center;gap:13px;padding:14px 2px;border-bottom:1px solid var(--line);cursor:pointer}.schedule-card:last-child{border:0}.schedule-time{width:58px;flex:0 0 58px;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums}.schedule-color{width:4px;height:42px;border-radius:8px;background:var(--fg);opacity:.75}.schedule-main{flex:1;min-width:0}.schedule-main strong{display:block;font-size:15px}.schedule-main small{display:block;color:var(--muted);margin-top:4px}.schedule-arrow{color:var(--muted);font-size:20px}.course-hero{padding:20px;border-radius:20px;background:var(--soft);margin-bottom:12px}.course-hero h2{font-size:22px;margin:0 0 6px}.course-section{margin-top:18px}.course-section-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 2px 9px}.course-section-title h2{margin:0}.schedule-meta{font-size:11px;color:var(--muted);margin-top:4px}.course-action{padding:9px 11px!important;font-size:12px!important}.schedule-remove{font-size:11px!important;padding:6px 8px!important}
 @media(max-width:390px){nav button{font-size:9px}.week-day{font-size:10px}.week-day strong{font-size:14px}}
@@ -181,7 +186,7 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
     const names = [
       ['國文','基本電學','生物','體育','電子學'],
       ['程式設計','數學','生物','體育','電子學'],
-      ['程式設計','數學','數學','基本電學','電子學'],
+      ['程式設計','國文','數學','基本電學','電子學'],
       ['程式設計','英文','數學','基本電學','電子學'],
       ['數學','微處理機','數位邏輯','數位邏輯','國文'],
       ['數位邏輯','微處理機','數位邏輯','英文','國文'],
@@ -335,27 +340,25 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
     const entries=entriesFor(scheduleDay);
     let body='';
     if(scheduleMode==='week'){
+      const axisStart=8*60,axisEnd=21*60+30,axisHeight=810;
       const columns=days.map((d,i)=>{
         const day=i+1,dayEntries=entriesFor(day),isWeekend=day>5;
-        const header=`<div class="week-column-head"><span>週${d}</span><small>${Number(dateForWeekday(day).slice(8,10))}日</small></div>`;
-        let slots='';
-        if(!isWeekend){
-          slots=weekdayPeriods.map((p,idx)=>{
-            const e=dayEntries.find(x=>inPeriod(x,p));
-            const title=titleOf(e);
-            return `<button class="week-mini-slot ${title?'filled':''}" type="button" ${addAttrs(e,day,p)}>${title?`<strong>${esc(title)}</strong><small>${esc(e.time||p[1])}</small>`:'＋'}</button>`;
-          }).join('');
-        } else {
-          slots=weekendPeriods.map((p,idx)=>{
-            const e=dayEntries.find(x=>inPeriod(x,p));const title=titleOf(e);
-            const span=idx===0?'weekend-span':idx===1?'weekend-span span3':'weekend-span span3';
-            return `<button class="week-mini-slot ${span} ${title?'filled':''}" type="button" ${addAttrs(e,day,p)}>${title?`<strong>${esc(title)}</strong><small>${esc(e.time||p[1])}</small>`:`${p[0]}<br>＋`}</button>`;
-          }).join('');
-        }
-        return `<div class="week-column ${day===todayWeekday?'today':''}">${header}${slots}</div>`;
+        const header=`<button class="week-column-head ${day===todayWeekday?'today':''}" type="button" data-action="select-schedule-day" data-day="${day}"><span>週${d}</span><small>${Number(dateForWeekday(day).slice(8,10))}日</small></button>`;
+        const cards=dayEntries.map(e=>{
+          const start=timeMinutes(e.time); if(start<axisStart||start>=axisEnd)return '';
+          let duration=50;
+          if(isWeekend){const periods=weekendPeriods;const match=periods.find(p=>inPeriod(e,p));duration=match?timeMinutes(match[2])-timeMinutes(match[1]):50;}
+          else if(e.schoolPreset==='weekday-2026' && e.time==='18:20') duration=170;
+          else if(e.time==='18:20') duration=170;
+          const top=((start-axisStart)/axisHeight)*100,height=Math.max(3,(duration/axisHeight)*100);
+          const title=titleOf(e);
+          const action=e.subject?'open-course':'edit-schedule-entry';
+          return `<button class="week-time-card" style="top:${top}%;height:${height}%" type="button" data-action="${action}" ${e.subject?`data-id="${esc(e.subject)}"`:`data-entry="${esc(e.id)}"`}><strong>${esc(title||'課程')}</strong><small>${esc(e.time||'')}</small></button>`;
+        }).join('');
+        return `<div class="week-time-column ${day===todayWeekday?'today':''}">${header}<div class="week-time-track">${cards}</div><button class="week-add-day" type="button" data-action="add-schedule" data-day="${day}">＋</button></div>`;
       }).join('');
       const first=dateForWeekday(1),last=dateForWeekday(7);
-      body=`<div class="week-mode-head"><strong>整週課表</strong><small>${first.replaceAll('-','/')} – ${last.replaceAll('-','/')}</small></div><div class="week-overview">${columns}</div>`;
+      body=`<div class="week-mode-head"><strong>整週課表</strong><small>${first.replaceAll('-','/')} – ${last.replaceAll('-','/')}</small></div><div class="week-time-axis"><div class="week-time-labels">${[8,10,12,14,16,18,20].map(h=>`<span style="top:${((h*60-axisStart)/axisHeight)*100}%">${String(h).padStart(2,'0')}:00</span>`).join('')}</div><div class="week-overview week-time-overview">${columns}</div></div>`;
     } else {
       const periods=scheduleDay<=5?weekdayPeriods:weekendPeriods;
       const rows=periods.map(p=>{const e=entries.find(x=>inPeriod(x,p));return `<div class="period-row"><div class="period-time"><strong>${p[0]}</strong>${p[1]}–${p[2]}</div>${slotMarkup(p,e,scheduleDay)}</div>`;}).join('');
