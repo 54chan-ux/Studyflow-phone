@@ -73,28 +73,30 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
 .lesson-review-card{padding:12px 0;border-bottom:1px solid var(--line)}.lesson-review-card:last-of-type{border-bottom:0}.lesson-review-units{padding:5px 0 0 2px}.lesson-review-units .unit-choice{padding:7px 0}.lesson-review-units input{width:20px;min-height:20px}
 .exam-suggestion-card{padding:12px 0;border-bottom:1px solid var(--line)}.exam-suggestion-card:last-child{border-bottom:0}.exam-suggestion-units{display:grid;gap:5px;padding:10px 2px 0}.exam-suggestion-card .bar{margin-top:7px}
 
-/* Today / full-week timetable controls and preset periods */
+/* StudyFlow timetable refinement */
 .schedule-view-toggle{display:flex;gap:4px;padding:4px;background:var(--soft);border-radius:13px;margin:0 0 12px}
 .schedule-view-toggle button{flex:1;background:transparent;color:var(--muted);min-height:36px;padding:7px 10px;font-size:13px}
 .schedule-view-toggle button.active{background:var(--card);color:var(--fg);box-shadow:0 1px 4px #00000012}
 .schedule-today{background:var(--soft)!important;color:var(--fg)!important;padding:8px 11px!important;font-size:12px!important;min-height:34px!important}
-.period-list{display:grid;gap:8px}
-.period-row{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;align-items:stretch}
-.period-time{padding:12px 2px;color:var(--muted);font-size:11px;font-variant-numeric:tabular-nums;display:flex;flex-direction:column;justify-content:center}
-.period-time strong{font-size:13px;color:var(--fg);font-weight:650}
-.period-slot{min-height:64px;border:1px dashed var(--line);border-radius:14px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:12px;background:transparent}
-.period-slot.filled{border-style:solid;border-color:var(--line);background:var(--soft);justify-content:flex-start;padding:0 11px;color:var(--fg)}
-.period-slot .schedule-card{min-height:62px;padding:10px 0;border:0}
-.week-overview{display:grid;grid-template-columns:repeat(7,minmax(118px,1fr));gap:8px;overflow-x:auto;padding-bottom:5px}
-.week-column{min-width:118px;background:var(--card);border:1px solid var(--line);border-radius:15px;padding:10px}
-.week-column.today{border-color:var(--fg)}
-.week-column-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:12px;font-weight:700}
-.week-column-head small{font-size:10px;color:var(--muted);font-weight:500}
-.week-mini-slot{padding:8px 7px;border:1px dashed var(--line);border-radius:10px;margin:6px 0;min-height:42px;font-size:10px;color:var(--muted)}
-.week-mini-slot.filled{background:var(--soft);border-style:solid;color:var(--fg)}
-.week-mini-slot strong{display:block;font-size:11px;margin-bottom:3px;overflow-wrap:anywhere}
-.week-mini-slot small{font-size:9px;color:var(--muted)}
-@media(max-width:390px){.period-row{grid-template-columns:82px minmax(0,1fr);gap:7px}.period-time{font-size:10px}.week-overview{grid-template-columns:repeat(7,minmax(108px,1fr))}}
+.period-list{display:grid;gap:7px}.period-row{display:grid;grid-template-columns:82px minmax(0,1fr);gap:9px;align-items:stretch}
+.period-time{padding:8px 2px;color:var(--muted);font-size:10px;font-variant-numeric:tabular-nums;display:flex;flex-direction:column;justify-content:center}.period-time strong{font-size:12px;color:var(--fg);font-weight:650}
+.period-slot{min-width:0;min-height:58px;border:1px solid var(--line);border-radius:13px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:12px;background:var(--soft)}
+.period-slot.filled{border-color:var(--line);background:var(--card);justify-content:flex-start;padding:0 10px;color:var(--fg)}
+.period-slot .schedule-card{min-height:56px;padding:8px 0;border:0}
+.week-overview{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;width:100%;overflow:visible;padding:0}
+.week-column{min-width:0;display:grid;grid-template-rows:34px repeat(8,44px);gap:4px;background:transparent;border:0;border-radius:0;padding:0}
+.week-column-head{grid-row:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;margin:0 0 3px;font-size:11px;font-weight:750;min-width:0;border-radius:9px;background:var(--soft);color:var(--fg)}
+.week-column-head small{font-size:9px;color:var(--muted);font-weight:500}.week-column.today .week-column-head{background:color-mix(in srgb,#4388df 15%,var(--soft));color:#3976bd}
+.week-mini-slot{min-width:0;width:100%;height:44px;min-height:44px;padding:3px 1px;margin:0;border:1px solid #e4e6e9;border-radius:8px;background:#f0f1f3;color:#9098a2;font-size:9px;font-weight:500;line-height:1.15;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;overflow:hidden;white-space:normal;overflow-wrap:anywhere}
+:root.dark .week-mini-slot{background:#292d33;border-color:#3a3f46;color:#aab2bc}
+.week-mini-slot.filled{background:#e8f0fb;border-color:#d6e3f5;color:#345b85}
+:root.dark .week-mini-slot.filled{background:#26364a;border-color:#354b64;color:#c4dcf8}
+.week-mini-slot strong{display:block;font-size:9px;line-height:1.2;font-weight:700;overflow-wrap:anywhere;max-height:2.4em;overflow:hidden}
+.week-mini-slot small{font-size:8px;color:inherit;opacity:.78;line-height:1}
+.week-mini-slot.weekend-span{height:auto;min-height:0;grid-row:span 2}.week-mini-slot.weekend-span.span3{grid-row:span 3}
+.week-mode-head{display:flex;align-items:center;justify-content:space-between;margin:2px 1px 10px}.week-mode-head strong{font-size:14px}.week-mode-head small{font-size:10px;color:var(--muted)}
+.schedule-custom-name{margin-top:8px}
+@media(max-width:390px){.period-row{grid-template-columns:76px minmax(0,1fr);gap:7px}.week-overview{gap:3px}.week-column{grid-template-rows:32px repeat(8,43px);gap:3px}.week-mini-slot{height:43px;min-height:43px;border-radius:7px;padding:2px 1px}.week-mini-slot strong{font-size:8px}.week-column-head{font-size:10px}}
 
 /* Weekly timetable: quiet iOS-like layout */
 .week-strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:4px 0 14px}.week-day{min-width:0;padding:9px 2px!important;border-radius:13px!important;background:var(--card)!important;color:var(--muted)!important;border:1px solid var(--line)!important;display:flex;flex-direction:column;gap:4px;font-size:11px}.week-day strong{font-size:15px;color:var(--fg)}.week-day.active{background:var(--fg)!important;color:var(--bg)!important;border-color:var(--fg)!important}.week-day.active strong{color:var(--bg)}.schedule-card{width:100%;text-align:left;background:transparent!important;color:var(--fg)!important;border:0!important;border-radius:0!important;min-height:66px;display:flex;align-items:center;gap:13px;padding:14px 2px;border-bottom:1px solid var(--line);cursor:pointer}.schedule-card:last-child{border:0}.schedule-time{width:58px;flex:0 0 58px;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums}.schedule-color{width:4px;height:42px;border-radius:8px;background:var(--fg);opacity:.75}.schedule-main{flex:1;min-width:0}.schedule-main strong{display:block;font-size:15px}.schedule-main small{display:block;color:var(--muted);margin-top:4px}.schedule-arrow{color:var(--muted);font-size:20px}.course-hero{padding:20px;border-radius:20px;background:var(--soft);margin-bottom:12px}.course-hero h2{font-size:22px;margin:0 0 6px}.course-section{margin-top:18px}.course-section-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 2px 9px}.course-section-title h2{margin:0}.schedule-meta{font-size:11px;color:var(--muted);margin-top:4px}.course-action{padding:9px 11px!important;font-size:12px!important}.schedule-remove{font-size:11px!important;padding:6px 8px!important}
@@ -171,6 +173,30 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
   } catch (_) {
     db = EMPTY_DB();
   }
+
+  // Import the user's photographed weekday timetable once, without creating subjects.
+  function seedSchoolTimetableOnce() {
+    if (db.scheduleEntries.some(e => e.schoolPreset === 'weekday-2026')) return;
+    if (db.scheduleEntries.length || db.subjects.some(s => Array.isArray(s.classDays) && s.classDays.length)) return; // Never overwrite an existing personal timetable.
+    const names = [
+      ['國文','基本電學','生物','體育','電子學'],
+      ['程式設計','數學','生物','體育','電子學'],
+      ['程式設計','數學','數學','基本電學','電子學'],
+      ['程式設計','英文','數學','基本電學','電子學'],
+      ['數學','微處理機','數位邏輯','數位邏輯','國文'],
+      ['數位邏輯','微處理機','數位邏輯','英文','國文'],
+      ['數位邏輯','微處理機','數位邏輯','英文','英文']
+    ];
+    const times=['08:20','09:20','10:20','11:20','13:10','14:10','15:10'];
+    names.forEach((row,periodIndex)=>row.forEach((title,dayIndex)=>{
+      const existing=db.subjects.find(x=>x.name===title);
+      db.scheduleEntries.push({id:makeId(),subject:existing?existing.id:'',customTitle:existing?'':title,kind:'weekly',weekday:dayIndex+1,time:times[periodIndex],schoolPreset:'weekday-2026'});
+    }));
+    // Weekday evening is an intentionally empty, editable slot.
+    [1,2,3,4,5].forEach(day=>db.scheduleEntries.push({id:makeId(),subject:'',customTitle:'',kind:'weekly',weekday:day,time:'18:20',schoolPreset:'weekday-2026'}));
+    save();
+  }
+  seedSchoolTimetableOnce();
 
   function localDate() {
     const d = new Date();
@@ -284,39 +310,59 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
         entries.push({id:'legacy-'+subject.id+'-'+weekday,subject:subject.id,time:subject.classTime||'19:00',kind:'legacy',displayKind:'每週'});
       }
     });
-    return entries.filter(e=>db.subjects.some(s=>s.id===e.subject)).sort((a,b)=>(a.time||'').localeCompare(b.time||''));
+    return entries.filter(e=>(e.customTitle||'') || db.subjects.some(s=>s.id===e.subject)).sort((a,b)=>(a.time||'').localeCompare(b.time||''));
   }
   function timetableView() {
     const days=['一','二','三','四','五','六','日'];
     const todayWeekday=(new Date().getDay()||7);
     const date=currentWeekDate(scheduleDay);
-    const periods = scheduleDay<=5 ? [
-      ['第 1 節','08:20','09:10'],['第 2 節','09:20','10:10'],['第 3 節','10:20','11:10'],
-      ['第 4 節','11:20','12:10'],['第 5 節','13:10','14:00'],['第 6 節','14:10','15:00'],['第 7 節','15:10','16:00']
-    ] : [['早上','09:00','12:10'],['下午','13:20','16:30'],['晚上','18:00','21:10']];
+    const weekdayPeriods=[
+      ['第1節','08:20','09:10'],['第2節','09:20','10:10'],['第3節','10:20','11:10'],['第4節','11:20','12:10'],
+      ['第5節','13:10','14:00'],['第6節','14:10','15:00'],['第7節','15:10','16:00'],['晚上','18:20','21:10']
+    ];
+    const weekendPeriods=[['早上','09:00','12:10'],['下午','13:20','16:30'],['晚上','18:00','21:10']];
     const dayButtons=days.map((d,i)=>`<button class="week-day ${scheduleDay===i+1?'active':''}" type="button" data-action="select-schedule-day" data-day="${i+1}"><span>週${d}</span><strong>${Number(dateForWeekday(i+1).slice(8,10))}</strong></button>`).join('');
     const entriesFor=(day)=>allScheduleEntriesForDay(day);
     const timeMinutes=t=>{if(!t||!/^\d{2}:\d{2}$/.test(t))return -1;const [h,m]=t.split(':').map(Number);return h*60+m;};
     const inPeriod=(entry,period)=>{const m=timeMinutes(entry.time);return m>=timeMinutes(period[1])&&m<timeMinutes(period[2]);};
+    const titleOf=e=>e?.customTitle || db.subjects.find(s=>s.id===e?.subject)?.name || '';
+    const addAttrs=(e,day,p)=>e?`data-action="${e.subject?'open-course':'edit-schedule-entry'}" ${e.subject?`data-id="${esc(e.subject)}"`:`data-entry="${esc(e.id)}"`}`:`data-action="add-schedule-period" data-day="${day}" data-time="${p[1]}"`;
     const slotMarkup=(period,entry,day)=>{
-      const label=`${period[0]} · ${period[1]}–${period[2]}`;
-      if(entry){const subject=db.subjects.find(s=>s.id===entry.subject);return `<div class="period-slot filled"><button class="schedule-card" type="button" data-action="open-course" data-id="${esc(entry.subject)}"><div class="schedule-main"><strong>${esc(subject?.name||'科目')}</strong><small>${entry.displayKind==='單次'?'單次課程':'固定每週'} · ${esc(entry.time||period[1])}</small></div><span class="schedule-arrow">›</span></button></div>`;}
-      return `<button class="period-slot" type="button" data-action="add-schedule-period" data-day="${day}" data-time="${period[1]}"><span>＋ 新增課程</span></button>`;
+      const title=titleOf(entry);
+      if(entry && title) return `<button class="period-slot filled" type="button" ${addAttrs(entry,day,period)}><span class="schedule-main"><strong>${esc(title)}</strong><small>${entry.displayKind==='單次'?'單次課程':'固定每週'} · ${esc(entry.time||period[1])}</small></span></button>`;
+      return `<button class="period-slot" type="button" ${addAttrs(entry,day,period)}><span>＋ 新增課程</span></button>`;
     };
     const entries=entriesFor(scheduleDay);
     let body='';
     if(scheduleMode==='week'){
-      body=`<div class="week-overview">${days.map((d,i)=>{const day=i+1,dayEntries=entriesFor(day),dayPeriods=day<=5?[
-        ['第1節','08:20','09:10'],['第2節','09:20','10:10'],['第3節','10:20','11:10'],['第4節','11:20','12:10'],['第5節','13:10','14:00'],['第6節','14:10','15:00'],['第7節','15:10','16:00']
-      ]:[['早上','09:00','12:10'],['下午','13:20','16:30'],['晚上','18:00','21:10']];
-      const slots=dayPeriods.map(p=>{const e=dayEntries.find(x=>inPeriod(x,p));const subject=e&&db.subjects.find(x=>x.id===e.subject);return `<button class="week-mini-slot ${e?'filled':''}" type="button" data-action="${e?'open-course':'add-schedule-period'}" ${e?`data-id="${esc(e.subject)}"`:`data-day="${day}" data-time="${p[1]}"`}>${e?`<strong>${esc(subject?.name||'科目')}</strong><small>${esc(e.time||p[1])}</small>`:`${p[0]}<br>＋`}</button>`;}).join('');
-      return `<div class="week-column ${day===todayWeekday?'today':''}"><div class="week-column-head"><span>週${d}</span><small>${Number(dateForWeekday(day).slice(8,10))}日</small></div>${slots}</div>`;}).join('')}</div>`;
+      const columns=days.map((d,i)=>{
+        const day=i+1,dayEntries=entriesFor(day),isWeekend=day>5;
+        const header=`<div class="week-column-head"><span>週${d}</span><small>${Number(dateForWeekday(day).slice(8,10))}日</small></div>`;
+        let slots='';
+        if(!isWeekend){
+          slots=weekdayPeriods.map((p,idx)=>{
+            const e=dayEntries.find(x=>inPeriod(x,p));
+            const title=titleOf(e);
+            return `<button class="week-mini-slot ${title?'filled':''}" type="button" ${addAttrs(e,day,p)}>${title?`<strong>${esc(title)}</strong><small>${esc(e.time||p[1])}</small>`:'＋'}</button>`;
+          }).join('');
+        } else {
+          slots=weekendPeriods.map((p,idx)=>{
+            const e=dayEntries.find(x=>inPeriod(x,p));const title=titleOf(e);
+            const span=idx===0?'weekend-span':idx===1?'weekend-span span3':'weekend-span span3';
+            return `<button class="week-mini-slot ${span} ${title?'filled':''}" type="button" ${addAttrs(e,day,p)}>${title?`<strong>${esc(title)}</strong><small>${esc(e.time||p[1])}</small>`:`${p[0]}<br>＋`}</button>`;
+          }).join('');
+        }
+        return `<div class="week-column ${day===todayWeekday?'today':''}">${header}${slots}</div>`;
+      }).join('');
+      const first=dateForWeekday(1),last=dateForWeekday(7);
+      body=`<div class="week-mode-head"><strong>整週課表</strong><small>${first.replaceAll('-','/')} – ${last.replaceAll('-','/')}</small></div><div class="week-overview">${columns}</div>`;
     } else {
+      const periods=scheduleDay<=5?weekdayPeriods:weekendPeriods;
       const rows=periods.map(p=>{const e=entries.find(x=>inPeriod(x,p));return `<div class="period-row"><div class="period-time"><strong>${p[0]}</strong>${p[1]}–${p[2]}</div>${slotMarkup(p,e,scheduleDay)}</div>`;}).join('');
-      const outside=entries.filter(e=>!periods.some(p=>inPeriod(e,p))).map(e=>{const subject=db.subjects.find(s=>s.id===e.subject);return `<button class="schedule-card" type="button" data-action="open-course" data-id="${esc(e.subject)}"><div class="schedule-time">${esc(e.time||'未定')}</div><div class="schedule-color"></div><div class="schedule-main"><strong>${esc(subject?.name||'科目')}</strong><small>${e.displayKind==='單次'?'單次課程':'固定每週'} · 其他時段</small></div><span class="schedule-arrow">›</span></button>`;}).join('');
+      const outside=entries.filter(e=>!periods.some(p=>inPeriod(e,p))).map(e=>{const title=titleOf(e);return `<button class="schedule-card" type="button" data-action="${e.subject?'open-course':'edit-schedule-entry'}" ${e.subject?`data-id="${esc(e.subject)}"`:`data-entry="${esc(e.id)}"`}><div class="schedule-time">${esc(e.time||'未定')}</div><div class="schedule-color"></div><div class="schedule-main"><strong>${esc(title||'課程')}</strong><small>${e.displayKind==='單次'?'單次課程':'固定每週'}</small></div><span class="schedule-arrow">›</span></button>`;}).join('');
       body=`<div class="panel"><div class="period-list">${rows}</div>${outside?`<div class="course-section"><div class="muted">其他時段</div>${outside}</div>`:''}</div>`;
     }
-    return `<div class="row sectionhead"><div><h2>每週課表</h2><div class="muted">${date.replaceAll('-',' / ')}</div></div><div class="head-actions"><button class="schedule-today" type="button" data-action="schedule-today">今天</button><button type="button" data-action="add-schedule">＋ 新增</button></div></div><div class="schedule-view-toggle"><button type="button" class="${scheduleMode==='day'?'active':''}" data-action="schedule-mode" data-mode="day">單日課表</button><button type="button" class="${scheduleMode==='week'?'active':''}" data-action="schedule-mode" data-mode="week">整週總覽</button></div><div class="week-strip">${dayButtons}</div>${body}<div class="muted" style="text-align:center;margin-top:8px">點選課程可查看內容；空白時段可直接新增課程</div>`;
+    return `<div class="row sectionhead"><div><h2>課表</h2>${scheduleMode==='day'?`<div class="muted">${date.replaceAll('-',' / ')}</div>`:''}</div><div class="head-actions">${scheduleMode==='day'?'<button class="schedule-today" type="button" data-action="schedule-today">今天</button>':''}<button type="button" data-action="add-schedule">＋ 新增</button></div></div><div class="schedule-view-toggle"><button type="button" class="${scheduleMode==='day'?'active':''}" data-action="schedule-mode" data-mode="day">單日課表</button><button type="button" class="${scheduleMode==='week'?'active':''}" data-action="schedule-mode" data-mode="week">整週總覽</button></div>${scheduleMode==='day'?`<div class="week-strip">${dayButtons}</div>`:''}${body}<div class="muted" style="text-align:center;margin-top:9px">點選課程可查看內容；點選空白時段可新增課程</div>`;
   }
   function dateForWeekday(weekday) { return currentWeekDate(weekday); }
   function courseDetailView() {
@@ -334,11 +380,12 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
       <div class="course-section"><div class="course-section-title"><h2>上課內容</h2><button type="button" class="course-action" data-action="add-lesson" data-id="${esc(subject.id)}">＋ 記錄內容</button></div><div class="panel">${lessons||'<div class="empty">還沒有上課紀錄。</div>'}</div></div>
       <div class="course-section"><div class="course-section-title"><h2>下一次考試</h2><button type="button" class="course-action" data-action="add-course-exam" data-id="${esc(subject.id)}">＋ 新增考試</button></div><div class="panel">${exams||'<div class="empty">尚未安排這個科目的考試。</div>'}</div></div>`;
   }
-  function scheduleEditor(subjectId, presetTime) {
-    if(!db.subjects.length){alert('請先新增科目。');return;}
-    const selected=subjectId||courseSubjectId||db.subjects[0].id;
+  function scheduleEditor(subjectId, presetTime, editEntry) {
+    const selected=editEntry ? (editEntry.subject||'') : (subjectId||courseSubjectId||db.subjects[0]?.id||'');
     const date=currentWeekDate(scheduleDay);
-    $('#app').insertAdjacentHTML('beforeend',`<div class="modal-backdrop" data-action="modal-close"><div class="task-modal" role="dialog" aria-modal="true"><div class="row"><div><div class="muted">課表設定</div><h2>新增課程</h2></div><button class="ghost" type="button" data-action="cancel-task">取消</button></div><label for="scheduleSubject">科目</label><select id="scheduleSubject">${db.subjects.map(s=>`<option value="${esc(s.id)}" ${s.id===selected?'selected':''}>${esc(s.name)}</option>`).join('')}</select><label for="scheduleKind">課程類型</label><select id="scheduleKind"><option value="weekly">每週固定</option><option value="once">單次課程</option></select><div id="weeklyFields"><label for="scheduleWeekday">每週星期</label><select id="scheduleWeekday">${['一','二','三','四','五','六','日'].map((d,i)=>`<option value="${i+1}" ${i+1===scheduleDay?'selected':''}>星期${d}</option>`).join('')}</select></div><div id="onceFields" class="hidden"><label for="scheduleDate">課程日期</label><input id="scheduleDate" type="date" value="${date}"></div><label for="scheduleTime">上課時間</label><input id="scheduleTime" type="time" class="datetime-center" value="${esc(presetTime||db.subjects.find(s=>s.id===selected)?.classTime||'19:00')}"><div class="actions"><button class="primary-action" type="button" data-action="save-schedule">儲存課程</button></div></div></div>`);
+    const kind=editEntry?.kind==='once'?'once':'weekly';
+    const custom=editEntry?.customTitle||'';
+    $('#app').insertAdjacentHTML('beforeend',`<div class="modal-backdrop" data-action="modal-close"><div class="task-modal" role="dialog" aria-modal="true"><div class="row"><div><div class="muted">課表設定</div><h2>${editEntry?'編輯課程':'新增課程'}</h2></div><button class="ghost" type="button" data-action="cancel-task">取消</button></div><label for="scheduleSubject">選擇既有科目（選填）</label><select id="scheduleSubject"><option value="">不加入科目清單</option>${db.subjects.map(s=>`<option value="${esc(s.id)}" ${s.id===selected?'selected':''}>${esc(s.name)}</option>`).join('')}</select><label for="scheduleCustomTitle" class="schedule-custom-name">或手動輸入課程名稱</label><input id="scheduleCustomTitle" type="text" maxlength="40" placeholder="例如：電子學" value="${esc(custom)}"><div class="formhint">手動輸入的名稱只會出現在這堂課，不會新增到科目清單。</div><label for="scheduleKind">課程類型</label><select id="scheduleKind"><option value="weekly" ${kind==='weekly'?'selected':''}>每週固定</option><option value="once" ${kind==='once'?'selected':''}>單次課程</option></select><div id="weeklyFields" class="${kind==='once'?'hidden':''}"><label for="scheduleWeekday">每週星期</label><select id="scheduleWeekday">${['一','二','三','四','五','六','日'].map((d,i)=>`<option value="${i+1}" ${Number(editEntry?.weekday||scheduleDay)===i+1?'selected':''}>星期${d}</option>`).join('')}</select></div><div id="onceFields" class="${kind==='once'?'':'hidden'}"><label for="scheduleDate">課程日期</label><input id="scheduleDate" type="date" value="${esc(editEntry?.date||date)}"></div><label for="scheduleTime">上課時間</label><input id="scheduleTime" type="time" class="datetime-center" value="${esc(editEntry?.time||presetTime||'19:00')}"><div class="actions"><button class="primary-action" type="button" data-action="save-schedule" data-edit-entry="${esc(editEntry?.id||'')}">儲存課程</button>${editEntry?`<button class="ghost danger" type="button" data-action="delete-schedule" data-id="${esc(editEntry.id)}">刪除課程</button>`:''}</div></div></div>`);
   }
   function courseExamEditor(subjectId) {
     const subject=db.subjects.find(s=>s.id===subjectId); if(!subject)return;
@@ -826,11 +873,12 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
     else if (action === 'schedule-today') { scheduleDay=(new Date().getDay()||7); scheduleMode='day'; render(); }
     else if (action === 'schedule-mode') { scheduleMode=button.dataset.mode==='week'?'week':'day'; render(); }
     else if (action === 'add-schedule-period') { scheduleDay=Number(button.dataset.day)||scheduleDay; scheduleEditor('',button.dataset.time||'08:20'); }
+    else if (action === 'edit-schedule-entry') { const entry=db.scheduleEntries.find(e=>e.id===button.dataset.entry); if(entry)scheduleEditor(entry.subject||'',entry.time,entry); }
     else if (action === 'open-course') { courseSubjectId=id; courseReturnTab='timetable'; tab='courseDetail'; render(); }
     else if (action === 'back-timetable') { tab=courseReturnTab||'timetable'; render(); }
     else if (action === 'add-schedule') scheduleEditor(button.dataset.subject||courseSubjectId||'');
-    else if (action === 'save-schedule') { const subjectId=$('#scheduleSubject').value,kind=$('#scheduleKind').value,time=$('#scheduleTime').value||'19:00'; db.scheduleEntries=db.scheduleEntries||[]; if(kind==='weekly') db.scheduleEntries.push({id:makeId(),subject:subjectId,kind:'weekly',weekday:Number($('#scheduleWeekday').value),time}); else {const date=$('#scheduleDate').value;if(!date){alert('請選擇課程日期。');return;}db.scheduleEntries.push({id:makeId(),subject:subjectId,kind:'once',date,time});} courseSubjectId=subjectId; tab='courseDetail'; save(); }
-    else if (action === 'delete-schedule') { if(confirm('確定移除這筆課程時間？')){db.scheduleEntries=(db.scheduleEntries||[]).filter(e=>e.id!==id);tab='courseDetail';save();} }
+    else if (action === 'save-schedule') { const subjectId=$('#scheduleSubject').value,customTitle=$('#scheduleCustomTitle').value.trim(),kind=$('#scheduleKind').value,time=$('#scheduleTime').value||'19:00',editId=button.dataset.editEntry; if(!subjectId&&!customTitle){alert('請選擇科目或輸入課程名稱。');return;} db.scheduleEntries=db.scheduleEntries||[]; const payload={subject:subjectId,customTitle:subjectId?'':customTitle,kind,time}; if(kind==='weekly')payload.weekday=Number($('#scheduleWeekday').value); else {const date=$('#scheduleDate').value;if(!date){alert('請選擇課程日期。');return;}payload.date=date;} if(editId){const at=db.scheduleEntries.findIndex(e=>e.id===editId);if(at>=0)db.scheduleEntries[at]={...db.scheduleEntries[at],...payload};}else db.scheduleEntries.push({id:makeId(),...payload}); courseSubjectId=subjectId; tab=subjectId?'courseDetail':'timetable'; save(); }
+    else if (action === 'delete-schedule') { if(confirm('確定移除這筆課程時間？')){db.scheduleEntries=(db.scheduleEntries||[]).filter(e=>e.id!==id);tab=courseSubjectId?'courseDetail':'timetable';save();} }
     else if (action === 'add-course-exam') courseExamEditor(id);
     else if (action === 'save-course-exam') { const name=$('#courseExamName').value.trim(),date=$('#courseExamDate').value,subjectId=id;if(!name||!date){alert('請填寫考試名稱和日期。');return;}const examId=makeId();db.exams.push({id:examId,name,date,subject:subjectId});const chosen=[...$('#app').querySelectorAll('input[name=courseExamUnit]:checked')].map(x=>x.value);chosen.forEach(unit=>db.examUnits.push({exam:examId,unit}));const custom=$('#courseExamCustom').value.split(/\n+/).map(x=>x.trim()).filter(Boolean);custom.forEach(name=>{let u=db.units.find(x=>x.subject===subjectId&&x.name.toLowerCase()===name.toLowerCase());if(!u){u={id:makeId(),subject:subjectId,name,done:false,fromExam:true};db.units.push(u);}db.examUnits.push({exam:examId,unit:u.id});});tab='courseDetail';save();}
     if (action === 'stats-period') { statsPeriod=button.dataset.value; statsDetail=null; render(); }
