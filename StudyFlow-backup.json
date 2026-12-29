@@ -1,0 +1,2549 @@
+{
+  "subjects": [
+    {
+      "id": "mwrwuqntsglpb",
+      "name": "國文"
+    },
+    {
+      "id": "mwrwux5onimiy",
+      "name": "英文"
+    },
+    {
+      "id": "my860no9k34yg",
+      "name": "數學"
+    },
+    {
+      "id": "mwrwvdb7p1ck2",
+      "name": "專一學校（基本電學）"
+    },
+    {
+      "id": "mwrwvosi5vjhk",
+      "name": "專一學校（電子學）"
+    },
+    {
+      "id": "mwrww4us9d2vx",
+      "name": "專二學校（數位邏輯）"
+    },
+    {
+      "id": "mwrwwfwcuk9mb",
+      "name": "專二學校（微處理機）"
+    },
+    {
+      "id": "mwrwwudmpv10u",
+      "name": "專二學校（程式設計）"
+    },
+    {
+      "id": "mwrwycopuhm5u",
+      "name": "專二建功（胡傑數學）"
+    },
+    {
+      "id": "mwrwx9338m3ot",
+      "name": "專一建功（基本電學）"
+    },
+    {
+      "id": "mwrwxgv7eaj7r",
+      "name": "專一建功（電子學）"
+    },
+    {
+      "id": "mwrwxugryxxl7",
+      "name": "專二建功（程式設計）"
+    },
+    {
+      "id": "mxzlz3n4pfd4i",
+      "name": "生物"
+    }
+  ],
+  "subjectLayout": "standard",
+  "subjectExpanded": {
+    "mwrwvdb7p1ck2": false,
+    "my860no9k34yg": false,
+    "mwrwuqntsglpb": false,
+    "mwrwux5onimiy": false,
+    "mwrwvosi5vjhk": false,
+    "mwrww4us9d2vx": false,
+    "mwrwwfwcuk9mb": false,
+    "mwrwwudmpv10u": false,
+    "mwrwycopuhm5u": false,
+    "mwrwx9338m3ot": false,
+    "mwrwxgv7eaj7r": false,
+    "mwrwxugryxxl7": false,
+    "mxzlz3n4pfd4i": false
+  },
+  "units": [
+    {
+      "id": "mwsog2ob6mt9l",
+      "subject": "mwrwwudmpv10u",
+      "name": "程式講義7-1",
+      "done": true
+    },
+    {
+      "id": "mwsog7rpb4rdy",
+      "subject": "mwrwwudmpv10u",
+      "name": "程式講義7-2",
+      "done": true
+    },
+    {
+      "id": "mwsoha6xpgjgl",
+      "subject": "mwrwwudmpv10u",
+      "name": "程式講義 習題 p7-29~7-46 (1hr)",
+      "done": false
+    },
+    {
+      "id": "mwsqcx46n11a4",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 5-1 （40）",
+      "done": false
+    },
+    {
+      "id": "mwsqdezxofyfg",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 5-2 （1hr)",
+      "done": false
+    },
+    {
+      "id": "mwsqe7w24zqk1",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學5-3 （1.5hr)",
+      "done": false
+    },
+    {
+      "id": "mwsqfa9c26nr6",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 5歷屆 p5-41~47 (40)",
+      "done": false
+    },
+    {
+      "id": "mwsqfwa4bj5gu",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 5歷屆 p5-48~53 (40)",
+      "done": false
+    },
+    {
+      "id": "mwsqgkp4b7j1j",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學6-1 （40）",
+      "done": true
+    },
+    {
+      "id": "mwsqgsljyursb",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學6-2（40）",
+      "done": true
+    },
+    {
+      "id": "mwsqh1f37gly5",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學6-3 （50）",
+      "done": true
+    },
+    {
+      "id": "mwsqhky8eyqst",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學6-4 （1.5hr）",
+      "done": false
+    },
+    {
+      "id": "mwsqibd2t2s71",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 歷屆p6-51~59 （1hr）",
+      "done": false
+    },
+    {
+      "id": "mwt3r5jwpk42d",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 6-1 6-2 （50）",
+      "done": true
+    },
+    {
+      "id": "mwt3rsz2e3egs",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 6-3 6-4 （40）",
+      "done": true
+    },
+    {
+      "id": "mwt3sxbwsr3od",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 6-5 6-6 歷屆p196-198 （50）",
+      "done": true
+    },
+    {
+      "id": "mwt3uxrfqdc30",
+      "subject": "mwrwuqntsglpb",
+      "name": "鴻門宴 （30）",
+      "done": true
+    },
+    {
+      "id": "mwt3xcyz8hrec",
+      "subject": "mwrwux5onimiy",
+      "name": "U3 (30)",
+      "done": true
+    },
+    {
+      "id": "mwt3xj2km1vg8",
+      "subject": "mwrwux5onimiy",
+      "name": "U4 (30)",
+      "done": true
+    },
+    {
+      "id": "mwt9gfskssstc",
+      "subject": "mwrwwudmpv10u",
+      "name": "補 9/12金峰 指標",
+      "done": false
+    },
+    {
+      "id": "mwtaqufbkncce",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 6-2 （30）",
+      "done": true
+    },
+    {
+      "id": "mwu5918ody92d",
+      "subject": "mwrwuqntsglpb",
+      "name": "樂府",
+      "done": false,
+      "sourceExamIds": [
+        "mwu5918m0egj6"
+      ]
+    },
+    {
+      "id": "mwu5v9veonc9p",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 5-4 5-5 （40）",
+      "done": true
+    },
+    {
+      "id": "mx4lb1le7gvms",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 6-2 問敏男",
+      "done": true
+    },
+    {
+      "id": "mx7cfqyhsd1al",
+      "subject": "mwrwxgv7eaj7r",
+      "name": "卓越 第八章 補課+例題 p67-88 (1hr)",
+      "done": true
+    },
+    {
+      "id": "mx7clm9knm9qn",
+      "subject": "mwrwwudmpv10u",
+      "name": "程設 第六章題目 p6-54~84 (1hr)",
+      "done": false
+    },
+    {
+      "id": "mx8t6j5ohcd4a",
+      "subject": "mwrww4us9d2vx",
+      "name": "數羅5-4",
+      "done": true
+    },
+    {
+      "id": "mx8t6tydpir9t",
+      "subject": "mwrww4us9d2vx",
+      "name": "數羅5-3",
+      "done": true
+    },
+    {
+      "id": "mx8t89trm0b7g",
+      "subject": "mwrww4us9d2vx",
+      "name": "數邏 第五章歷屆 p156-158",
+      "done": true,
+      "doneAt": "2026-12-25T03:53:13.903Z"
+    },
+    {
+      "id": "mxeolj72gw07l",
+      "subject": "mwrww4us9d2vx",
+      "name": "數邏 6-1～6-4 ）2hr)",
+      "done": true
+    },
+    {
+      "id": "my2gh70a70s7c",
+      "subject": "mwrww4us9d2vx",
+      "name": "數邏第7章",
+      "done": true,
+      "doneAt": "2026-12-25T05:14:04.070Z"
+    },
+    {
+      "id": "my86835nmqfuz",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 1-1 實數與絕對值",
+      "done": false
+    },
+    {
+      "id": "my86835n5vc5k",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 1-2 直角坐標系",
+      "done": false
+    },
+    {
+      "id": "my86835nrtq3w",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 1-3 函數及其圖形",
+      "done": false
+    },
+    {
+      "id": "my86835ntp61k",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 1-4 一元二次不等式",
+      "done": false
+    },
+    {
+      "id": "my86835nbb1lq",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 2-1 有向角及其度量",
+      "done": false
+    },
+    {
+      "id": "my86835n8xful",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 2-2 三角函數的定義與性質",
+      "done": false
+    },
+    {
+      "id": "my86835nowzqw",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 2-3 任意角的三角函數",
+      "done": false
+    },
+    {
+      "id": "my86835nuyxc1",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 2-4 三角函數的圖形與週期",
+      "done": false
+    },
+    {
+      "id": "my86835nf5u45",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 2-5 正弦定理與餘弦定理",
+      "done": false
+    },
+    {
+      "id": "my86835nqatt6",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 3-1 向量及其基本運算",
+      "done": false
+    },
+    {
+      "id": "my86835ntp5kd",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 3-2 向量的內積",
+      "done": false
+    },
+    {
+      "id": "my86835nyagt2",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 3-3 內積的應用",
+      "done": false
+    },
+    {
+      "id": "my86835ndhlyz",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 4-1 多項式的四則運算",
+      "done": false
+    },
+    {
+      "id": "my86835nkn3hr",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 4-2 餘式與因式定理",
+      "done": false
+    },
+    {
+      "id": "my86835nfhyy9",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 4-3 多項式方程式",
+      "done": false
+    },
+    {
+      "id": "my86835nq6t3a",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 4-4 分式與根式的運算",
+      "done": false
+    },
+    {
+      "id": "my86835n35fn6",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 5-1 直線方程式",
+      "done": false
+    },
+    {
+      "id": "my86835np5ut5",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 5-2 圓方程式",
+      "done": false
+    },
+    {
+      "id": "my86835nh83ei",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 5-3 圓與直線的關係",
+      "done": false
+    },
+    {
+      "id": "my86835nfxss6",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 6-1 等差數列與等差級數",
+      "done": false
+    },
+    {
+      "id": "my86835ngg9zr",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 6-2 等比數列與等比級數",
+      "done": false
+    },
+    {
+      "id": "my86835nuuwb8",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 7-1 排列",
+      "done": false
+    },
+    {
+      "id": "my86835niyuem",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 7-2 組合",
+      "done": false
+    },
+    {
+      "id": "my86835njzy9v",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 8-1 和差角公式",
+      "done": false
+    },
+    {
+      "id": "my86835nhsua8",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 8-2 三角測量",
+      "done": false
+    },
+    {
+      "id": "my86835nh16df",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 8-3 複數平面",
+      "done": false
+    },
+    {
+      "id": "my86835nj21dz",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 9-1 指數",
+      "done": false
+    },
+    {
+      "id": "my86835ndoh1z",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 9-2 指數函數及其圖形",
+      "done": false
+    },
+    {
+      "id": "my86835nxbizi",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 9-3 對數",
+      "done": false
+    },
+    {
+      "id": "my86835no1fg5",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 9-4 對數函數及其圖形",
+      "done": false
+    },
+    {
+      "id": "my86835nfog8k",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 9-5 常用對數及其應用",
+      "done": false
+    },
+    {
+      "id": "my86835nvyff1",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 10-1 空間概念",
+      "done": false
+    },
+    {
+      "id": "my86835n0aeop",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 10-2 空間向量的內積",
+      "done": false
+    },
+    {
+      "id": "my86835nwpqp8",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 10-3 空間向量的外積",
+      "done": false
+    },
+    {
+      "id": "my86835ncwwqw",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 10-4 空間中的平面",
+      "done": false
+    },
+    {
+      "id": "my86835nwzyk6",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 11-1 一次方程組與矩陣列運算",
+      "done": false
+    },
+    {
+      "id": "my86835n1j7bx",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 11-2 矩陣的運算",
+      "done": false
+    },
+    {
+      "id": "my86835nmn1yx",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 12-1 二元一次不等式",
+      "done": false
+    },
+    {
+      "id": "my86835nvgrkk",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 12-2 線性規劃",
+      "done": false
+    },
+    {
+      "id": "my86835nbgluq",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 13-1 拋物線",
+      "done": false
+    },
+    {
+      "id": "my86835nri132",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 13-2 橢圓",
+      "done": false
+    },
+    {
+      "id": "my86835ncxcbv",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 13-3 雙曲線",
+      "done": false
+    },
+    {
+      "id": "my86835nyknfy",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 14-1 極限的概念",
+      "done": false
+    },
+    {
+      "id": "my86835nio6y2",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 14-2 多項式函數的導數與導函數",
+      "done": false
+    },
+    {
+      "id": "my86835nhv60s",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 14-3 微分公式",
+      "done": false
+    },
+    {
+      "id": "my86835nd448e",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 14-4 微分的應用",
+      "done": false
+    },
+    {
+      "id": "my86835njx4ry",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 15-1 數列的極限",
+      "done": false
+    },
+    {
+      "id": "my86835nlew05",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 15-2 積分的概念與反導函數",
+      "done": false
+    },
+    {
+      "id": "my86835njj662",
+      "subject": "my860no9k34yg",
+      "name": "數學講義 15-3 多項式函數的積分",
+      "done": false
+    },
+    {
+      "id": "my86d6l09uu99",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 1-1 電的特性",
+      "done": false
+    },
+    {
+      "id": "my86d6l2mhtmr",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 1-2 單位系統、符號與次冪",
+      "done": false
+    },
+    {
+      "id": "my86d6l27u9ev",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 1-3 能量",
+      "done": false
+    },
+    {
+      "id": "my86d6l2h2mfg",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 1-4 電荷與電流",
+      "done": false
+    },
+    {
+      "id": "my86d6l2vdaf1",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 1-5 電壓",
+      "done": false
+    },
+    {
+      "id": "my86d6l2hiekg",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 1-6 功率與電度",
+      "done": false
+    },
+    {
+      "id": "my86d6l2xvuql",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 1-7 效率與電池容量",
+      "done": false
+    },
+    {
+      "id": "my86d6l2kkzt7",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 2-1 電阻與電導",
+      "done": false
+    },
+    {
+      "id": "my86d6l26qdsu",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 2-2 英制長度與截面積",
+      "done": false
+    },
+    {
+      "id": "my86d6l2z9er1",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 2-3 電阻與溫度的關係",
+      "done": false
+    },
+    {
+      "id": "my86d6l2zeoie",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 2-4 色碼電阻、歐姆定律與電功率的關係",
+      "done": false
+    },
+    {
+      "id": "my86d6l2eujf4",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 2-5 焦耳定律",
+      "done": false
+    },
+    {
+      "id": "my86d6l2rqxoq",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 3-1 克希荷夫電壓定律（KVL）",
+      "done": false
+    },
+    {
+      "id": "my86d6l2d2762",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 3-2 克希荷夫電流定律（KCL）",
+      "done": false
+    },
+    {
+      "id": "my86d6l29cnvs",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 3-3 串聯電路",
+      "done": false
+    },
+    {
+      "id": "my86d6l2q7e6o",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 3-4 並聯電路",
+      "done": false
+    },
+    {
+      "id": "my86d6l21p2xj",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 3-5 惠斯登電橋（Wheatstone bridge）",
+      "done": false
+    },
+    {
+      "id": "my86d6l2pvpgs",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 3-6 Y↔Δ 轉換",
+      "done": false
+    },
+    {
+      "id": "my86d6l2vjyj5",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 3-7 特殊電阻網路的解題技巧（補充教材）",
+      "done": false
+    },
+    {
+      "id": "my86d6l2pxp1w",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 4-1 接地法以及節點電壓法（含超節點）",
+      "done": false
+    },
+    {
+      "id": "my86d6l2bmyfr",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 4-2 Bus Bar（公共排法）以及密爾門定理",
+      "done": false
+    },
+    {
+      "id": "my86d6l26q7us",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 4-3 迴路電流法（含超網目）及迴路電流進階解法",
+      "done": false
+    },
+    {
+      "id": "my86d6l2rweuo",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 4-4 重疊定理",
+      "done": false
+    },
+    {
+      "id": "my86d6l2exmo9",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 4-5 戴維寧等效定理（端點電壓等效）及多重戴維寧等效",
+      "done": false
+    },
+    {
+      "id": "my86d6l24v23s",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 4-6 諾頓定理",
+      "done": false
+    },
+    {
+      "id": "my86d6l2pa11h",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 4-7 最大功率轉移定理",
+      "done": false
+    },
+    {
+      "id": "my86d6l23b544",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 5-1 電容器及電容量（含電荷守恆定律）",
+      "done": false
+    },
+    {
+      "id": "my86d6l2qgiv1",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 5-2 電容器的串聯（含電容器的電壓平衡）",
+      "done": false
+    },
+    {
+      "id": "my86d6l2rl6r8",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 5-3 電容器的並聯（含 Y-Δ 轉換及特殊電容網路）",
+      "done": false
+    },
+    {
+      "id": "my86d6l2tpvow",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 5-4 電力線、電場、庫倫靜電定律",
+      "done": false
+    },
+    {
+      "id": "my86d6l2golem",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 5-5 電場強度 E 與電通密度 D",
+      "done": false
+    },
+    {
+      "id": "my86d6l2btzs8",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 5-6 電位能、電位與電位梯度（介質強度）",
+      "done": false
+    },
+    {
+      "id": "my86d6l2b6kl8",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 6-1 磁場特性、庫倫磁力定律與磁場強度",
+      "done": false
+    },
+    {
+      "id": "my86d6l28d5nv",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 6-2 磁通量、磁通密度、磁阻與磁動勢",
+      "done": false
+    },
+    {
+      "id": "my86d6l2su0lz",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 6-3 電磁效應",
+      "done": false
+    },
+    {
+      "id": "my86d6l2wuia2",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 6-4 電感器、自感量及互感量",
+      "done": false
+    },
+    {
+      "id": "my86d6l2qb9rs",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 6-5 電感器的串並聯電路以及電感器的儲能",
+      "done": false
+    },
+    {
+      "id": "my86d6l2kcauj",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 7-1 電容器與電感器的充電瞬間與穩態",
+      "done": false
+    },
+    {
+      "id": "my86d6l2782po",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 7-2 電容器與電感器的暫態",
+      "done": false
+    },
+    {
+      "id": "my86d6l23kisn",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 8-1 向量運算",
+      "done": true,
+      "doneAt": "2026-12-29T10:26:26.868Z"
+    },
+    {
+      "id": "my86d6l2lsbhr",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 8-2 交流電",
+      "done": true,
+      "doneAt": "2026-12-29T11:29:34.087Z"
+    },
+    {
+      "id": "my86d6l2i06zc",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 9-1 純電阻（R）、純電感（L）與純電容（C）交流電路",
+      "done": false
+    },
+    {
+      "id": "my86d6l2egzrk",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 9-2 RL 交流串聯電路與 RC 交流串聯電路",
+      "done": false
+    },
+    {
+      "id": "my86d6l2bys1g",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 9-3 RLC 交流串聯電路",
+      "done": false
+    },
+    {
+      "id": "my86d6l27yl0i",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 9-4 RL 交流並聯電路與 RC 交流並聯電路",
+      "done": false
+    },
+    {
+      "id": "my86d6l2y3i3h",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 9-5 RLC 交流並聯電路",
+      "done": false
+    },
+    {
+      "id": "my86d6l2ksfiu",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 10-1 瞬間功率",
+      "done": false
+    },
+    {
+      "id": "my86d6l2p81vw",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 10-2 視在功率（S）、平均功率（P）與虛功率（Q）",
+      "done": false
+    },
+    {
+      "id": "my86d6l2dm9at",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 10-3 功率因數的改善",
+      "done": false
+    },
+    {
+      "id": "my86d6l2cnh54",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 11-1 串聯諧振電路",
+      "done": false
+    },
+    {
+      "id": "my86d6l2y0oex",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 11-2 並聯諧振電路",
+      "done": false
+    },
+    {
+      "id": "my86d6l2pci8e",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 12-1 單相二線制與單相三線制",
+      "done": false
+    },
+    {
+      "id": "my86d6l2pnjtq",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 12-2 三相電源及三相電路",
+      "done": false
+    },
+    {
+      "id": "my86d6l2np6rd",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 12-3 三相電功率的測量",
+      "done": false
+    },
+    {
+      "id": "my86d6l2obmt9",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 12-4 電源使用安全",
+      "done": false
+    },
+    {
+      "id": "my86d6l26nycr",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 13-1 工業安全及衛生",
+      "done": false
+    },
+    {
+      "id": "my86d6l2wcjz0",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 13-2 消防安全的認識",
+      "done": false
+    },
+    {
+      "id": "my86d6l2jman0",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 13-3 電源與電線過載實作",
+      "done": false
+    },
+    {
+      "id": "my86d6l2gaouf",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 14-1 低功率電烙鐵、量測電表、電源供應器之使用",
+      "done": false
+    },
+    {
+      "id": "my86d6l2ts2an",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 14-2 電阻之識別及量測",
+      "done": false
+    },
+    {
+      "id": "my86d6l2k45yb",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 14-3 交直流電壓及直流電流之量測",
+      "done": false
+    },
+    {
+      "id": "my86d6l23t96m",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 15-1 電感電容電阻表之使用",
+      "done": false
+    },
+    {
+      "id": "my86d6l2v125p",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 15-2 電感器、電容器之識別及量測",
+      "done": false
+    },
+    {
+      "id": "my86d6l2qubi7",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 15-3 信號產生器、示波器之使用",
+      "done": false
+    },
+    {
+      "id": "my86d6l2kt2la",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 16-1 照明燈具之認識、安裝及檢修",
+      "done": false
+    },
+    {
+      "id": "my86d6l28icab",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 16-2 電熱器具之認識、安裝及檢修",
+      "done": false
+    },
+    {
+      "id": "my86d6l2u5us1",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "基本電學 16-3 旋轉類器具之認識、安裝及檢修",
+      "done": false
+    },
+    {
+      "id": "my8evsjrmas3n",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 3-1 組合語言的發展過程",
+      "done": false
+    },
+    {
+      "id": "my8evsjrshtak",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 3-2 組合語言的指令格式",
+      "done": false
+    },
+    {
+      "id": "my8evsjr73ps5",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 3-3 組合語言的假指令",
+      "done": false
+    },
+    {
+      "id": "my8evsjro9ixg",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 3-4 組合語言的定址模式",
+      "done": false
+    },
+    {
+      "id": "my8evsjr1kzjy",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 3-5 組合語言的常用指令",
+      "done": false
+    },
+    {
+      "id": "my8evsjrfiosb",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 3-6 副程式與巨集",
+      "done": false
+    },
+    {
+      "id": "my8evsjr50zgc",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 4-1 資料傳輸方式",
+      "done": false
+    },
+    {
+      "id": "my8evsjrehczf",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 4-2 串列資料傳輸標準介面",
+      "done": false
+    },
+    {
+      "id": "my8evsjr26j0z",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 4-3 並列資料傳輸標準介面",
+      "done": false
+    },
+    {
+      "id": "my8evsjrx1cie",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 4-4 輸出入裝置與電腦標準介面",
+      "done": false
+    },
+    {
+      "id": "my8evsjrvsmqy",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 4-5 並列式介面晶片",
+      "done": false
+    },
+    {
+      "id": "my8evsjrr8uvg",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 5-1 中斷的基本概念",
+      "done": false
+    },
+    {
+      "id": "my8evsjrqfj0l",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 5-2 中斷控制原理及優先順序",
+      "done": false
+    },
+    {
+      "id": "my8evsjrikfez",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 5-3 中斷式資料傳輸原理",
+      "done": false
+    },
+    {
+      "id": "my8evsjr8ap0r",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 5-4 常用中斷控制器晶片介紹",
+      "done": false
+    },
+    {
+      "id": "my8evsjr5lkbl",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 6-1 記憶體的種類",
+      "done": false
+    },
+    {
+      "id": "my8evsjrm0zhp",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 6-2 半導體記憶體資料存取之基本原理",
+      "done": false
+    },
+    {
+      "id": "my8evsjr6wwwo",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 6-3 記憶體位址範圍之表示與擴充",
+      "done": false
+    },
+    {
+      "id": "my8evsjr90lke",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 6-4 高容量資料儲存裝置資料存取之基本原理",
+      "done": false
+    },
+    {
+      "id": "my8evsjrxhw6b",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 6-5 直接記憶體存取（DMA）之基本原理",
+      "done": false
+    },
+    {
+      "id": "my8evsjrb4yla",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 6-6 常用 DMA 控制晶片",
+      "done": false
+    },
+    {
+      "id": "my8evsjr93e19",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 7-1 多核心微處理機之基本概念",
+      "done": false
+    },
+    {
+      "id": "my8evsjr0tutd",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 7-2 多核心與多處理機架構",
+      "done": false
+    },
+    {
+      "id": "my8evsjr8h841",
+      "subject": "mwrwwfwcuk9mb",
+      "name": "微處理機 7-3 多核心微處理機之應用",
+      "done": false
+    },
+    {
+      "id": "my8ewpall5e5t",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 1-1 電子元件的發展歷史及未來趨勢",
+      "done": false
+    },
+    {
+      "id": "my8ewpalvzfm1",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 1-2 基本波形認識",
+      "done": false
+    },
+    {
+      "id": "my8ewpaloimb7",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 1-3 各種儀表之操作",
+      "done": false
+    },
+    {
+      "id": "my8ewpaljxu5o",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 1-4 工業安全衛生",
+      "done": false
+    },
+    {
+      "id": "my8ewpalh5gha",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 2-1 本質、P型及N型半導體",
+      "done": false
+    },
+    {
+      "id": "my8ewpalwtd3o",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 2-2 P-N接面二極體",
+      "done": false
+    },
+    {
+      "id": "my8ewpalvkqhu",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 2-3 稽納二極體",
+      "done": false
+    },
+    {
+      "id": "my8ewpal7z71f",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 2-4 發光二極體",
+      "done": false
+    },
+    {
+      "id": "my8ewpal2ke90",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 2-5 整流電路",
+      "done": false
+    },
+    {
+      "id": "my8ewpalr6ciu",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 2-6 濾波電路",
+      "done": false
+    },
+    {
+      "id": "my8ewpalgjvva",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 3-1 雙極性接面電晶體之構造及特性",
+      "done": false
+    },
+    {
+      "id": "my8ewpalz1cr5",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 3-2 雙極性接面電晶體之特性曲線",
+      "done": false
+    },
+    {
+      "id": "my8ewpal63cz1",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 3-3 雙極性接面電晶體之直流偏壓",
+      "done": false
+    },
+    {
+      "id": "my8ewpal7zb6m",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 3-4 音訊放大電路",
+      "done": false
+    },
+    {
+      "id": "my8ewpal1lxzl",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 4-1 雙極性接面電晶體放大器工作原理",
+      "done": false
+    },
+    {
+      "id": "my8ewpalh8qz7",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 4-2 共射極放大電路",
+      "done": false
+    },
+    {
+      "id": "my8ewpalzmu9e",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 4-3 共集極放大電路",
+      "done": false
+    },
+    {
+      "id": "my8ewpalcsbet",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 4-4 共基極放大電路",
+      "done": false
+    },
+    {
+      "id": "my8ewpal4i069",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 4-5 各種放大組態之比較",
+      "done": false
+    },
+    {
+      "id": "my8ewpalove9c",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 5-1 增益數以及分貝數",
+      "done": false
+    },
+    {
+      "id": "my8ewpalpyvks",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 5-2 電阻電容（RC）耦合串級放大電路",
+      "done": false
+    },
+    {
+      "id": "my8ewpale2qii",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 5-3 直接耦合串級放大電路",
+      "done": false
+    },
+    {
+      "id": "my8ewpalfx2bj",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 6-1 金氧半場效電晶體之構造及特性",
+      "done": false
+    },
+    {
+      "id": "my8ewpalynd9c",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 6-2 空乏型金氧半場效電晶體之特性曲線",
+      "done": false
+    },
+    {
+      "id": "my8ewpal55dbs",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 6-3 增強型金氧半場效電晶體之特性曲線",
+      "done": false
+    },
+    {
+      "id": "my8ewpalglydu",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 6-4 金氧半場效電晶體之直流偏壓",
+      "done": false
+    },
+    {
+      "id": "my8ewpal15p3b",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 7-1 金氧半場效電晶體放大器工作原理",
+      "done": false
+    },
+    {
+      "id": "my8ewpalm9jmf",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 7-2 共源極放大電路",
+      "done": false
+    },
+    {
+      "id": "my8ewpalvponf",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 7-3 共汲極放大電路",
+      "done": false
+    },
+    {
+      "id": "my8ewpal8unyi",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 7-4 共閘極放大電路",
+      "done": false
+    },
+    {
+      "id": "my8ewpalf97fi",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 8-1 多級放大系統",
+      "done": false
+    },
+    {
+      "id": "my8ewpalu180l",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 8-2 直接耦合串級放大電路",
+      "done": false
+    },
+    {
+      "id": "my8ewpal36001",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 8-3 米勒效應（Miller effect）",
+      "done": false
+    },
+    {
+      "id": "my8ewpalkw6t3",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 8-4 疊接放大電路",
+      "done": false
+    },
+    {
+      "id": "my8ewpalncgkf",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 9-1 金氧半場效電晶體反相器",
+      "done": false
+    },
+    {
+      "id": "my8ewpal3zwuy",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 9-2 金氧半場效電晶體反及閘",
+      "done": false
+    },
+    {
+      "id": "my8ewpalyfobb",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 9-3 金氧半場效電晶體反或閘",
+      "done": false
+    },
+    {
+      "id": "my8ewpaluj18m",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 9-4 金氧半場效電晶體數位電路",
+      "done": false
+    },
+    {
+      "id": "my8ewpalph3xd",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 10-1 理想運算放大器的認識",
+      "done": false
+    },
+    {
+      "id": "my8ewpallj1ss",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 10-2 運算放大器之特性及參數",
+      "done": false
+    },
+    {
+      "id": "my8ewpalunvoj",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 10-3 反相及非反相放大器",
+      "done": false
+    },
+    {
+      "id": "my8ewpalqrftz",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 10-4 加法器及減法器",
+      "done": false
+    },
+    {
+      "id": "my8ewpal1xzmm",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 10-5 積分器及微分器",
+      "done": false
+    },
+    {
+      "id": "my8ewpalrhejb",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 10-6 比較器",
+      "done": false
+    },
+    {
+      "id": "my8ewpal6i5aj",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 11-1 振盪原理",
+      "done": false
+    },
+    {
+      "id": "my8ewpal3pidx",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 11-2 正弦波產生電路",
+      "done": false
+    },
+    {
+      "id": "my8ewpalcbpn8",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 11-3 施密特觸發器",
+      "done": false
+    },
+    {
+      "id": "my8ewpalat2af",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 11-4 方波產生電路",
+      "done": false
+    },
+    {
+      "id": "my8ewpal7tsao",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 11-5 三角波產生電路",
+      "done": false
+    },
+    {
+      "id": "my8ewpalag6bw",
+      "subject": "mwrwvosi5vjhk",
+      "name": "電子學 11-6 一階濾波器",
+      "done": false
+    },
+    {
+      "id": "my8j4dzuad7zm",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 1-1 spend / take / cost 當「花費」的用法",
+      "done": false
+    },
+    {
+      "id": "my8j4dzug06i1",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 1-2 (A) cannot (help) but + V / (B) cannot help + V-ing 不禁……；忍不住……",
+      "done": false
+    },
+    {
+      "id": "my8j4dzurg4dh",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 1-3 Phrasal verb (... to) + N / V-ing 由 to 當介系詞形成的動詞片語",
+      "done": false
+    },
+    {
+      "id": "my8j4dzu65lwj",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 1-4 V-ing + V 主詞為動名詞",
+      "done": false
+    },
+    {
+      "id": "my8j4dzuzyfac",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 1-5 keep / stop / protect / prevent ... from ... 避免／阻止／保護／預防……",
+      "done": false
+    },
+    {
+      "id": "my8j4dzutirc9",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 1-6 Linking verbs 連綴動詞",
+      "done": false
+    },
+    {
+      "id": "my8j4dzu4g9v3",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 2-1 watch / see / hear / feel / ... + O + V / V-ing / p.p 感官動詞",
+      "done": false
+    },
+    {
+      "id": "my8j4dzulpu3t",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 2-2 find / keep / leave + O + V-ing / p.p. / adj. 發現……，覺得……／保持……／使……（成某種狀態）",
+      "done": false
+    },
+    {
+      "id": "my8j4dzuerytj",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 2-3 S + demand / suggest / insist + that + S (+ should) + V ... 要求／建議／堅持某人做……",
+      "done": false
+    },
+    {
+      "id": "my8j4dzus9jog",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 2-4 make + O + V / have + O + V / p.p. / let + O + V 使役動詞",
+      "done": false
+    },
+    {
+      "id": "my8j4dzunw8rj",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 2-5 完成式 + since + 子句 / 時間點、for + 一段時間",
+      "done": false
+    },
+    {
+      "id": "my8j4dzuc6v5l",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 2-6 S + be + p.p. (+ by O) 被動語態",
+      "done": false
+    },
+    {
+      "id": "my8j4dzu76ywz",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 3-1 對等連接詞",
+      "done": false
+    },
+    {
+      "id": "my8j4dzubu3us",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 3-2 whether / if 是否……",
+      "done": false
+    },
+    {
+      "id": "my8j4dzuj6yco",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 3-3 (Do not / Don't / Never) V ...（否定）祈使句、V ...(,) and / or ... 祈使句與 and / or 連用",
+      "done": false
+    },
+    {
+      "id": "my8j4dzuha005",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 4-1 A + be / V + as adj. / adv. as B A和B一樣……的／地",
+      "done": false
+    },
+    {
+      "id": "my8j4dzufmj40",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 4-2 One ... The Other ...／One ... Another ... The other ...／Some ... Some / Others ...／Some ... The others ...",
+      "done": false
+    },
+    {
+      "id": "my8j4dzu8sfyh",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 4-3 Quantifiers 量詞",
+      "done": false
+    },
+    {
+      "id": "my8j4dzukztzn",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 4-4 prefer ... to ... 喜歡……甚於……",
+      "done": false
+    },
+    {
+      "id": "my8j4dzujrx2n",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 4-5 such (a / an) (+ adj.) + N 如此……",
+      "done": false
+    },
+    {
+      "id": "my8j4dzurt09v",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 4-6 not every / always / both / all / ... 部分否定",
+      "done": false
+    },
+    {
+      "id": "my8j4dzulicbm",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 5-1 Wh-ever (+ S) + V ..., S + V... 無論……",
+      "done": false
+    },
+    {
+      "id": "my8j4dzu58kk2",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 5-2 to one's surprise, S + V... 令人驚訝的是，……",
+      "done": false
+    },
+    {
+      "id": "my8j4dzud66h2",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 5-3 (A) too + adj. / adv. + to V 太……不能做……、(B) adj. / adv. + enough to V 夠……可以做……",
+      "done": false
+    },
+    {
+      "id": "my8j4dzu4jm7x",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 5-4 (A) As soon as S + V, S + V、(B) The minute / moment / instant S + V, S + V 一……就……",
+      "done": false
+    },
+    {
+      "id": "my8j4dzucli0z",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 5-5 (A) S + aux. + not + V ... + until ...、(B) It + is / was + not until ... + that S + V...、(C) Not until ... + aux. + S + V... 直到……才……",
+      "done": false
+    },
+    {
+      "id": "my8j4dzugdsiu",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 5-6 so + adj. / adv. + that + S + V 如此……以致於……",
+      "done": false
+    },
+    {
+      "id": "my8j4dzumg4ym",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 6-1 S + V, V-ing 或 V-ing, S + V 現在分詞構句",
+      "done": false
+    },
+    {
+      "id": "my8j4dzuhjv4y",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 6-2 S + V, p.p. 或 p.p., S + V 過去分詞構句",
+      "done": false
+    },
+    {
+      "id": "my8j4dzumj44p",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 6-3 N + V-ing ...、N + p.p. ... 分詞片語",
+      "done": false
+    },
+    {
+      "id": "my8j4dzuf4epp",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 7-1 despite / in spite of / regardless of + N / V-ing ... 儘管／儘管／不論",
+      "done": false
+    },
+    {
+      "id": "my8j4dzugqv2v",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 7-2 although / though / while + S + V... 雖然……，但是……",
+      "done": false
+    },
+    {
+      "id": "my8j4dzu6klz5",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 7-3 (A) in order (not) to + V、(B) in order that + S + V、(C) so as (not) to + V、(D) so that + S + V 為了（不要）……／以便（不要）……",
+      "done": false
+    },
+    {
+      "id": "my8j4dzuw837c",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 8-1 it is / was + 強調部分 + that ... 分裂句",
+      "done": false
+    },
+    {
+      "id": "my8j4dzu6qjy6",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 8-2 It's said / believed / reported / expected / rumored that .... 據說／據信／據報導／預計／據謠傳",
+      "done": false
+    },
+    {
+      "id": "my8j4dzu2h1sz",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 8-3 It + be / V ... + that 子句",
+      "done": false
+    },
+    {
+      "id": "my8j4dzuz0law",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 9-1 what / where / when / why / how / ... (+ S) + V 疑問詞引導的名詞子句",
+      "done": false
+    },
+    {
+      "id": "my8j4dzusajzb",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 9-2 that + S + V that 引導的名詞子句",
+      "done": false
+    },
+    {
+      "id": "my8j4dzuvnrku",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 9-3 What / All (that) + S + V + is / was (to) V / N / that / wh- S + V ……就是……／……就只是……",
+      "done": false
+    },
+    {
+      "id": "my8j4dzuszgmf",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 10-1 N(,) who / which / that / whom / whose / ... 關係代名詞形成的關係子句",
+      "done": false
+    },
+    {
+      "id": "my8j4dzujjblp",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 10-2 ..., all / both / neither / none / ... + of whom / which ...",
+      "done": false
+    },
+    {
+      "id": "my8j4dzum1hwk",
+      "subject": "mwrwux5onimiy",
+      "name": "英文 非選Book 10-3 N(,) when / where / why ... 關係副詞形成的關係子句",
+      "done": false
+    },
+    {
+      "id": "my8naktipttyk",
+      "subject": "mwrwvdb7p1ck2",
+      "name": "U8統測",
+      "done": true,
+      "doneAt": "2026-12-29T11:56:42.906Z"
+    },
+    {
+      "id": "my8nofwniti0o",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 先秦 文學史簡圖（p11）",
+      "done": false
+    },
+    {
+      "id": "my8nofwobwjnw",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 先秦 散文（p12）",
+      "done": false
+    },
+    {
+      "id": "my8nofwo0wkmx",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 先秦 韻文（p14）",
+      "done": false
+    },
+    {
+      "id": "my8nofwoa3n2z",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 兩漢 文學史簡圖（p16）",
+      "done": false
+    },
+    {
+      "id": "my8nofwonnzyl",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 兩漢 史傳散文（p17）",
+      "done": false
+    },
+    {
+      "id": "my8nofwolizl4",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 兩漢 政論散文（p17）",
+      "done": false
+    },
+    {
+      "id": "my8nofwoxo1no",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 兩漢 韻文（p18）",
+      "done": false
+    },
+    {
+      "id": "my8nofwouro8j",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 六朝 文學史簡圖（p20）",
+      "done": false
+    },
+    {
+      "id": "my8nofwox47j6",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 六朝 駢文（p21）",
+      "done": false
+    },
+    {
+      "id": "my8nofwo8gd4l",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 六朝 筆記小說（p21）",
+      "done": false
+    },
+    {
+      "id": "my8nofwote0m6",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 六朝 文學批評（p22）",
+      "done": false
+    },
+    {
+      "id": "my8nofwo3ynzh",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 六朝 韻文（p23）",
+      "done": false
+    },
+    {
+      "id": "my8nofworjari",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 隋唐五代 文學史簡圖（p24）",
+      "done": false
+    },
+    {
+      "id": "my8nofwoe6dnr",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 隋唐五代 古文（p25）",
+      "done": false
+    },
+    {
+      "id": "my8nofwo5gj02",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 隋唐五代 傳奇（p26）",
+      "done": false
+    },
+    {
+      "id": "my8nofwo2brxr",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 隋唐五代 韻文（p27）",
+      "done": false
+    },
+    {
+      "id": "my8nofwoto1p8",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 宋代 文學史簡圖（p31）",
+      "done": false
+    },
+    {
+      "id": "my8nofwo978s9",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 宋代 古文（p32）",
+      "done": false
+    },
+    {
+      "id": "my8nofwo3vup1",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 宋代 話本（p32）",
+      "done": false
+    },
+    {
+      "id": "my8nofwozlcc4",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 宋代 韻文（p33）",
+      "done": false
+    },
+    {
+      "id": "my8nofwors9t6",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 元代 文學史簡圖（p34）",
+      "done": false
+    },
+    {
+      "id": "my8nofwogdi4l",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 元代 章回小說（p35）",
+      "done": false
+    },
+    {
+      "id": "my8nofwofncx4",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 元代 韻文（p36）",
+      "done": false
+    },
+    {
+      "id": "my8nofwoizqkz",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 明清 文學史簡圖（p38）",
+      "done": false
+    },
+    {
+      "id": "my8nofwou3ajm",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 明清 散文（p39）",
+      "done": false
+    },
+    {
+      "id": "my8nofwo09nir",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 明清 章回小說（p40）",
+      "done": false
+    },
+    {
+      "id": "my8nofwodt5hp",
+      "subject": "mwrwuqntsglpb",
+      "name": "國學常識 明清 韻文（p41）",
+      "done": false
+    },
+    {
+      "id": "my8nofwo20r46",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 1 燭之武退秦師（p44）",
+      "done": false
+    },
+    {
+      "id": "my8nofwoqqpz8",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 2 莊子選——庖丁解牛（p54）",
+      "done": false
+    },
+    {
+      "id": "my8nofwojb7z7",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 3 蒹葭（p64）",
+      "done": false
+    },
+    {
+      "id": "my8nofwouprj7",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 4 漁父（p74）",
+      "done": false
+    },
+    {
+      "id": "my8nofwoojayo",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 5 樂府詩選——長干行（p84）",
+      "done": false
+    },
+    {
+      "id": "my8nofwoahl0j",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 6 蘭亭集序（p92）",
+      "done": false
+    },
+    {
+      "id": "my8nofwoa6ecs",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 7 桃花源記（p102）",
+      "done": false
+    },
+    {
+      "id": "my8nofwo9komg",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 8 師說（p112）",
+      "done": false
+    },
+    {
+      "id": "my8nofwowv1as",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 9 種樹郭橐駝傳（p124）",
+      "done": false
+    },
+    {
+      "id": "my8nofwoqrywi",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 10 旅夜書懷（p136）",
+      "done": false
+    },
+    {
+      "id": "my8nofwo8pjkd",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 11 夢溪筆談選（p144）",
+      "done": false
+    },
+    {
+      "id": "my8nofwopt9cm",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 12 岳陽樓記（p156）",
+      "done": false
+    },
+    {
+      "id": "my8nofwo6n84c",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 13 赤壁賦（p168）",
+      "done": false
+    },
+    {
+      "id": "my8nofwoxqxoy",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 14 念奴嬌赤壁懷古（p180）",
+      "done": false
+    },
+    {
+      "id": "my8nofwo1633o",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 15 郁離子選——魯般（p188）",
+      "done": false
+    },
+    {
+      "id": "my8nofwov3xh8",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 16 天工開物選（p198）",
+      "done": false
+    },
+    {
+      "id": "my8nofwo1l6ph",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 17 晚遊六橋待月記（p208）",
+      "done": false
+    },
+    {
+      "id": "my8nofwo2v3je",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 18 賈探春敏慧興利（p218）",
+      "done": false
+    },
+    {
+      "id": "my8nofwojkr8y",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 19 臺煤減稅片（p234）",
+      "done": false
+    },
+    {
+      "id": "my8nofwoyhh2f",
+      "subject": "mwrwuqntsglpb",
+      "name": "國文 新讀力 20 清代臺灣鐵路買票收費章程（p244）",
+      "done": false
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mwsohnkt15eye",
+      "title": "程式講義7-1",
+      "date": "2026-11-23",
+      "done": true,
+      "unit": "mwsog2ob6mt9l"
+    },
+    {
+      "id": "mwt3y16i121so",
+      "title": "鴻門宴 （30）",
+      "date": "2026-11-23",
+      "done": true,
+      "unit": "mwt3uxrfqdc30"
+    },
+    {
+      "id": "mwt3z0vvb80fm",
+      "title": "電子學6-3 （50）",
+      "date": "2026-11-23",
+      "done": true,
+      "unit": "mwsqh1f37gly5"
+    },
+    {
+      "id": "mwt3z7w9lawuz",
+      "title": "微處理機 6-1  （50）",
+      "date": "2026-11-23",
+      "done": true,
+      "unit": "mwt3r5jwpk42d",
+      "time": "19:00"
+    },
+    {
+      "id": "mwtarbflupccb",
+      "title": "捷運看鴻門宴",
+      "date": "2026-11-23",
+      "time": "",
+      "done": false
+    },
+    {
+      "id": "mwu5kld9pae3t",
+      "title": "U3 (30)",
+      "date": "2026-11-24",
+      "time": "18:00",
+      "done": true,
+      "unit": "mwt3xcyz8hrec"
+    },
+    {
+      "id": "mwu5mwzkhaeyx",
+      "title": "生物 第二章",
+      "date": "2026-11-24",
+      "time": "19:00",
+      "done": true
+    },
+    {
+      "id": "mwu67td6u7cr8",
+      "title": "U4 (30)",
+      "date": "2026-11-24",
+      "time": "19:00",
+      "done": true,
+      "unit": "mwt3xj2km1vg8"
+    },
+    {
+      "id": "mwujreeazbqve",
+      "title": "基本電學 5-4 （40）",
+      "date": "2026-11-24",
+      "time": "19:00",
+      "done": true,
+      "unit": "mwu5v9veonc9p"
+    },
+    {
+      "id": "mx4ifjp5mgji2",
+      "title": "微處理機 6-3 6-4 （40）",
+      "date": "2026-12-01",
+      "time": "19:30",
+      "done": false,
+      "unit": "mwt3rsz2e3egs"
+    },
+    {
+      "id": "mx7cfzqfuxkao",
+      "title": "卓越 第八章 補課+例題 p67-88 (1hr)",
+      "date": "2026-12-03",
+      "time": "17:25",
+      "done": true,
+      "unit": "mx7cfqyhsd1al"
+    },
+    {
+      "id": "mx7clsf82sus6",
+      "title": "程設 第六章題目 p6-54~84 (1hr)",
+      "date": "2026-12-03",
+      "time": "19:00",
+      "done": false,
+      "unit": "mx7clm9knm9qn"
+    },
+    {
+      "id": "mx8t6vm3l76zi",
+      "title": "數羅5-3",
+      "date": "2026-12-04",
+      "time": "19:00",
+      "done": true,
+      "unit": "mx8t6tydpir9t"
+    },
+    {
+      "id": "mx8t72ufitq9r",
+      "title": "數羅5-4",
+      "date": "2026-12-04",
+      "time": "19:00",
+      "done": true,
+      "unit": "mx8t6j5ohcd4a"
+    },
+    {
+      "id": "mx8t8bldocow4",
+      "title": "數邏 第五章歷屆 p156-158",
+      "date": "2026-12-04",
+      "time": "19:00",
+      "done": true,
+      "unit": "mx8t89trm0b7g",
+      "doneAt": "2026-12-25T03:53:13.903Z"
+    },
+    {
+      "id": "mx8tap8bq86oq",
+      "title": "程式講義 第七章 歷屆習題(1hr)",
+      "date": "2026-12-04",
+      "time": "19:00",
+      "done": false,
+      "unit": "mwsoha6xpgjgl"
+    },
+    {
+      "id": "mxeomedeptobb",
+      "title": "數邏 6-1～6-4 ）2hr)",
+      "date": "2026-12-08",
+      "time": "19:00",
+      "done": true,
+      "unit": "mxeolj72gw07l"
+    },
+    {
+      "id": "mxjzbzaoaysi5",
+      "title": "微處理機 6-3 6-4 （40）",
+      "date": "2026-12-12",
+      "time": "19:00",
+      "done": true,
+      "unit": "mwt3rsz2e3egs"
+    },
+    {
+      "id": "mxjzc1oon1clk",
+      "title": "微處理機 6-5 6-6 歷屆p196-198 （50）",
+      "date": "2026-12-12",
+      "time": "19:00",
+      "done": true,
+      "unit": "mwt3sxbwsr3od"
+    },
+    {
+      "id": "mxjzc4pnf3sbh",
+      "title": "微處理機 6-2 （30）",
+      "date": "2026-12-12",
+      "time": "19:00",
+      "done": true,
+      "unit": "mwtaqufbkncce"
+    },
+    {
+      "id": "mxjzc7u07vx53",
+      "title": "微處理機 6-2 問敏男",
+      "date": "2026-12-12",
+      "time": "19:00",
+      "done": true,
+      "unit": "mx4lb1le7gvms"
+    },
+    {
+      "id": "mxmzaftrtmvks",
+      "title": "問cs ip",
+      "date": "2026-12-14",
+      "time": "",
+      "done": false
+    },
+    {
+      "id": "mxmzazic1iktv",
+      "title": "問微處理機 定址法",
+      "date": "2026-12-14",
+      "time": "",
+      "done": false
+    },
+    {
+      "id": "mxyj8zcuu9w93",
+      "title": "卓越電子學OPA p1~5",
+      "date": "2026-12-22",
+      "time": "",
+      "done": true,
+      "doneAt": "2026-12-22T12:21:27.011Z"
+    },
+    {
+      "id": "my2ghtirvqe96",
+      "title": "數邏 7-1",
+      "date": "2026-12-25",
+      "time": "11:55",
+      "done": true,
+      "unit": "my2gh70a70s7c",
+      "doneAt": "2026-12-25T05:14:04.069Z"
+    },
+    {
+      "id": "my8jcw1mcemep",
+      "title": "英文 非選Book 1-1 spend / take / cost 當「花費」的用法",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "done": false,
+      "unit": "my8j4dzuad7zm"
+    },
+    {
+      "id": "my8jcxbtqq9jw",
+      "title": "英文 非選Book 1-2 (A) cannot (help) but + V / (B) cannot help + V-ing 不禁……；忍不住……",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "done": false,
+      "unit": "my8j4dzug06i1"
+    },
+    {
+      "id": "my8jdt183tict",
+      "title": "基本電學 8-1 向量運算",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "done": true,
+      "unit": "my86d6l23kisn",
+      "doneAt": "2026-12-29T10:26:26.868Z"
+    },
+    {
+      "id": "my8jdu297y1x9",
+      "title": "基本電學 8-2 交流電",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "done": true,
+      "unit": "my86d6l2lsbhr",
+      "doneAt": "2026-12-29T11:29:34.087Z"
+    },
+    {
+      "id": "my8naprg6rxh6",
+      "title": "U8統測歷屆試題",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "done": true,
+      "unit": "my8naktipttyk",
+      "doneAt": "2026-12-29T11:56:42.906Z"
+    },
+    {
+      "id": "my8nposm9227d",
+      "title": "國文 新讀力 1 燭之武退秦師（p44）",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "done": false,
+      "unit": "my8nofwo20r46"
+    }
+  ],
+  "exams": [],
+  "examUnits": [],
+  "rests": [
+    {
+      "id": "mx4igiskaz085",
+      "date": "2026-12-01",
+      "afterTaskId": "mx4ifbek2r4c8",
+      "minutes": 10
+    },
+    {
+      "id": "mx4igo68kfd9c",
+      "date": "2026-12-01",
+      "afterTaskId": "mx425097owcsn",
+      "minutes": 10
+    },
+    {
+      "id": "mx7cj0ylq6uvf",
+      "date": "2026-12-03",
+      "afterTaskId": "mx7cfzqfuxkao",
+      "minutes": 10
+    },
+    {
+      "id": "mx7clv5ngtmr1",
+      "date": "2026-12-03",
+      "afterTaskId": "mx7ciwa9xy9hf",
+      "minutes": 10
+    }
+  ],
+  "testRecords": [
+    {
+      "id": "mwu5918m0egj6",
+      "name": "新讀力20回",
+      "code": "04101",
+      "subject": "mwrwuqntsglpb",
+      "type": "課堂小考",
+      "score": 76,
+      "date": "2026-11-24",
+      "blindspots": [
+        {
+          "name": "（吳岳）四庫全書",
+          "unitId": "mwu5918n75gqn"
+        },
+        {
+          "name": "樂府",
+          "unitId": "mwu5918ody92d"
+        }
+      ],
+      "corrected": false
+    },
+    {
+      "id": "mx4269riiaofd",
+      "name": "二段數學",
+      "code": "03301",
+      "subject": "mwrwutzyv3c6c",
+      "type": "段考",
+      "score": 35,
+      "date": "2026-11-26",
+      "corrected": false,
+      "blindspots": []
+    },
+    {
+      "id": "mx4273noguh9q",
+      "name": "二段基電",
+      "code": "11301",
+      "subject": "mwrwvdb7p1ck2",
+      "type": "段考",
+      "score": 66,
+      "date": "2026-11-26",
+      "corrected": false,
+      "blindspots": []
+    }
+  ],
+  "questionBooks": [
+    {
+      "id": "mxyoy1irk91lt",
+      "subject": "mwrwx9338m3ot",
+      "name": "劉易基本電學（三）",
+      "teacherDays": [
+        6
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "mxyozalxv872r",
+      "bookId": "mxyoy1irk91lt",
+      "subject": "mwrwx9338m3ot",
+      "page": "13",
+      "title": "範例三",
+      "detail": "解法，邏輯不懂",
+      "remindAt": "2026-12-26T13:00",
+      "createdAt": "2026-12-22T12:40:34.677Z",
+      "done": true,
+      "answer": "極座標從0度開始加",
+      "doneAt": "2026-12-27T15:53:21.184Z"
+    }
+  ],
+  "lessons": [],
+  "scheduleEntries": [
+    {
+      "id": "mxzltg0k6dmc8",
+      "subject": "mwrwuqntsglpb",
+      "kind": "weekly",
+      "weekday": 1,
+      "time": "08:20"
+    },
+    {
+      "id": "mxzltuujrhozy",
+      "subject": "mwrwwudmpv10u",
+      "kind": "weekly",
+      "weekday": 1,
+      "time": "09:20"
+    },
+    {
+      "id": "mxzltzmik482b",
+      "subject": "mwrwwudmpv10u",
+      "kind": "weekly",
+      "weekday": 1,
+      "time": "10:20"
+    },
+    {
+      "id": "mxzlu2xo9bnk4",
+      "subject": "mwrwwudmpv10u",
+      "kind": "weekly",
+      "weekday": 1,
+      "time": "11:20"
+    },
+    {
+      "id": "mxzluaxqrm0qg",
+      "subject": "mwrwutzyv3c6c",
+      "kind": "weekly",
+      "weekday": 1,
+      "time": "13:10"
+    },
+    {
+      "id": "mxzluijgms19d",
+      "subject": "mwrww4us9d2vx",
+      "kind": "weekly",
+      "weekday": 1,
+      "time": "14:10"
+    },
+    {
+      "id": "mxzlunkla48h3",
+      "subject": "mwrww4us9d2vx",
+      "kind": "weekly",
+      "weekday": 1,
+      "time": "15:10"
+    },
+    {
+      "id": "mxzlwzm3qhcyx",
+      "subject": "mwrwux5onimiy",
+      "kind": "weekly",
+      "weekday": 2,
+      "time": "11:20"
+    },
+    {
+      "id": "mxzlx41mcvcc5",
+      "subject": "mwrwuqntsglpb",
+      "kind": "weekly",
+      "weekday": 2,
+      "time": "10:20"
+    },
+    {
+      "id": "mxzlx8cizxatv",
+      "subject": "mwrwutzyv3c6c",
+      "kind": "weekly",
+      "weekday": 2,
+      "time": "09:20"
+    },
+    {
+      "id": "mxzly09430df3",
+      "subject": "mwrww4us9d2vx",
+      "kind": "weekly",
+      "weekday": 2,
+      "time": "13:10"
+    },
+    {
+      "id": "mxzly4oypx4db",
+      "subject": "mwrwwfwcuk9mb",
+      "kind": "weekly",
+      "weekday": 2,
+      "time": "14:10"
+    },
+    {
+      "id": "mxzly8lzqzzj1",
+      "subject": "mwrwwudmpv10u",
+      "kind": "weekly",
+      "weekday": 2,
+      "time": "15:10"
+    },
+    {
+      "id": "mxzlz7dr91ekt",
+      "subject": "mxzlz3n4pfd4i",
+      "kind": "weekly",
+      "weekday": 3,
+      "time": "08:20"
+    },
+    {
+      "id": "mxzlzb2t2bghc",
+      "subject": "mxzlz3n4pfd4i",
+      "kind": "weekly",
+      "weekday": 3,
+      "time": "09:20"
+    },
+    {
+      "id": "mxzlzgqbxtjkx",
+      "subject": "mwrwutzyv3c6c",
+      "kind": "weekly",
+      "weekday": 3,
+      "time": "10:20"
+    },
+    {
+      "id": "mxzlzl4wmpa39",
+      "subject": "mwrwutzyv3c6c",
+      "kind": "weekly",
+      "weekday": 3,
+      "time": "11:20"
+    },
+    {
+      "id": "mxzlzxcvvf800",
+      "subject": "mwrww4us9d2vx",
+      "kind": "weekly",
+      "weekday": 3,
+      "time": "13:10"
+    },
+    {
+      "id": "mxzm08b6f97mm",
+      "subject": "mwrwwfwcuk9mb",
+      "kind": "weekly",
+      "weekday": 3,
+      "time": "14:10"
+    },
+    {
+      "id": "mxzm0c35yxwzz",
+      "subject": "mwrwwudmpv10u",
+      "kind": "weekly",
+      "weekday": 3,
+      "time": "15:10"
+    },
+    {
+      "id": "my07x142xqkp9",
+      "subject": "mwrwvdb7p1ck2",
+      "kind": "weekly",
+      "weekday": 4,
+      "time": "10:20"
+    },
+    {
+      "id": "my8jbbu6lzvf4",
+      "subject": "mwrwvdb7p1ck2",
+      "customTitle": "",
+      "kind": "weekly",
+      "time": "08:20",
+      "weekday": 2
+    },
+    {
+      "id": "my8jbhz835rjj",
+      "subject": "my860no9k34yg",
+      "customTitle": "",
+      "kind": "weekly",
+      "time": "09:20",
+      "weekday": 2
+    },
+    {
+      "id": "my8jbuitorhco",
+      "subject": "my860no9k34yg",
+      "customTitle": "",
+      "kind": "weekly",
+      "time": "13:10",
+      "weekday": 1
+    }
+  ],
+  "studySessions": [
+    {
+      "id": "my2jcde5gw6og",
+      "taskId": "my2ghtirvqe96",
+      "taskTitle": "數邏第7章",
+      "subject": "mwrww4us9d2vx",
+      "startedAt": "2026-12-25T03:56:30.106Z",
+      "endedAt": "2026-12-25T05:13:51.821Z",
+      "date": "2026-12-25",
+      "durationMs": 4641715
+    },
+    {
+      "id": "my8k9qwyes7o7",
+      "taskId": "my8jdt183tict",
+      "taskTitle": "基本電學 8-1 向量運算",
+      "subject": "mwrwvdb7p1ck2",
+      "startedAt": "2026-12-29T10:02:07.092Z",
+      "endedAt": "2026-12-29T10:26:26.050Z",
+      "date": "2026-12-29",
+      "durationMs": 1458958
+    },
+    {
+      "id": "my8lt1nt2yimm",
+      "taskId": "my8jdu297y1x9",
+      "taskTitle": "基本電學 8-2 交流電",
+      "subject": "mwrwvdb7p1ck2",
+      "startedAt": "2026-12-29T10:34:06.629Z",
+      "endedAt": "2026-12-29T11:09:26.057Z",
+      "date": "2026-12-29",
+      "durationMs": 2119428
+    },
+    {
+      "id": "my8mix9rgh4fe",
+      "taskId": "my8jdu297y1x9",
+      "taskTitle": "基本電學 8-2 交流電",
+      "subject": "mwrwvdb7p1ck2",
+      "startedAt": "2026-12-29T11:22:48.389Z",
+      "endedAt": "2026-12-29T11:29:33.423Z",
+      "date": "2026-12-29",
+      "durationMs": 405034
+    },
+    {
+      "id": "my8nhtueemhge",
+      "taskId": "my8naprg6rxh6",
+      "taskTitle": "U8統測",
+      "subject": "mwrwvdb7p1ck2",
+      "startedAt": "2026-12-29T11:51:16.384Z",
+      "endedAt": "2026-12-29T11:56:41.941Z",
+      "date": "2026-12-29",
+      "durationMs": 325557
+    }
+  ],
+  "activeTimer": {
+    "taskId": "my8nposm9227d",
+    "taskTitle": "國文 新讀力 1 燭之武退秦師（p44）",
+    "subject": "mwrwuqntsglpb",
+    "startedAt": 1798545805421
+  },
+  "examCodeSettings": {
+    "subjectCodes": {
+      "mwrwuqntsglpb": "04",
+      "mwrwutzyv3c6c": "03",
+      "mwrwux5onimiy": "05",
+      "mwrwvdb7p1ck2": "11",
+      "mwrwvosi5vjhk": "12",
+      "mwrww4us9d2vx": "21",
+      "mwrwwfwcuk9mb": "22",
+      "mwrwwudmpv10u": "23",
+      "mwrwx9338m3ot": "51",
+      "mwrwxgv7eaj7r": "51",
+      "mwrwxugryxxl7": "52",
+      "mwrwycopuhm5u": "53"
+    },
+    "typeCodes": {
+      "課堂小考": "1",
+      "黃卷": "2",
+      "段考": "3",
+      "模擬考": "5"
+    },
+    "serialWidth": 2,
+    "template": "{subject}{type}{serial}"
+  }
+}
