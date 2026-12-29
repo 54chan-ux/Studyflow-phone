@@ -105,6 +105,7 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
 
 /* Weekly timetable: quiet iOS-like layout */
 .week-strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:4px 0 14px}.week-day{min-width:0;padding:9px 2px!important;border-radius:13px!important;background:var(--card)!important;color:var(--muted)!important;border:1px solid var(--line)!important;display:flex;flex-direction:column;gap:4px;font-size:11px}.week-day strong{font-size:15px;color:var(--fg)}.week-day.active{background:var(--fg)!important;color:var(--bg)!important;border-color:var(--fg)!important}.week-day.active strong{color:var(--bg)}.schedule-card{width:100%;text-align:left;background:transparent!important;color:var(--fg)!important;border:0!important;border-radius:0!important;min-height:66px;display:flex;align-items:center;gap:13px;padding:14px 2px;border-bottom:1px solid var(--line);cursor:pointer}.schedule-card:last-child{border:0}.schedule-time{width:58px;flex:0 0 58px;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums}.schedule-color{width:4px;height:42px;border-radius:8px;background:var(--fg);opacity:.75}.schedule-main{flex:1;min-width:0}.schedule-main strong{display:block;font-size:15px}.schedule-main small{display:block;color:var(--muted);margin-top:4px}.schedule-arrow{color:var(--muted);font-size:20px}.course-hero{padding:20px;border-radius:20px;background:var(--soft);margin-bottom:12px}.course-hero h2{font-size:22px;margin:0 0 6px}.course-section{margin-top:18px}.course-section-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 2px 9px}.course-section-title h2{margin:0}.schedule-meta{font-size:11px;color:var(--muted);margin-top:4px}.course-action{padding:9px 11px!important;font-size:12px!important}.schedule-remove{font-size:11px!important;padding:6px 8px!important}
+.subject-order-tools{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 0;margin-top:8px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.subject-order-tools>div{display:flex;gap:6px}.subjects-list.compact .subject-card{padding:12px 14px;margin-bottom:8px}.subjects-list.compact .subject-card .item{padding:8px 0}.subjects-list.compact .subject-card .bar{margin-top:7px}.subject-layout-panel{padding:13px 15px}.subject-layout-panel .row{flex-wrap:wrap}
 @media(max-width:390px){nav button{font-size:9px}.week-day{font-size:10px}.week-day strong{font-size:14px}}
 
 </style>
@@ -137,6 +138,7 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
   const EMPTY_DB = () => ({subjects: [], units: [], tasks: [], exams: [], examUnits: [], rests: [], testRecords: [], questionBooks: [], questions: [], studySessions: [], lessons: [], scheduleEntries: [], activeTimer: null});
   let db = EMPTY_DB();
   let tab = 'today';
+  let subjectEditMode = false;
   let scheduleDay = (new Date().getDay() || 7);
   let scheduleMode = 'day';
   let courseSubjectId = '';
@@ -157,6 +159,7 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
     const source = value && typeof value === 'object' ? value : {};
     return {
       subjects: Array.isArray(source.subjects) ? source.subjects : [],
+      subjectLayout: source.subjectLayout === 'compact' ? 'compact' : 'standard',
       units: Array.isArray(source.units) ? source.units : [],
       tasks: Array.isArray(source.tasks) ? source.tasks : [],
       exams: Array.isArray(source.exams) ? source.exams : [],
@@ -433,19 +436,20 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
   }
 
   function subjectsView() {
-    const cards = db.subjects.map(subject => {
+    const cards = db.subjects.map((subject, subjectIndex) => {
       const units = db.units.filter(unit => unit.subject === subject.id);
       const done = units.filter(unit => unit.done).length;
       const activeUnits = units.filter(unit => !unit.done);
       const completedUnits = units.filter(unit => unit.done);
       const unitRow = (unit, completed=false) => { const origins=(unit.sourceExamIds|| (unit.sourceExamId?[unit.sourceExamId]:[])).map(id=>db.testRecords?.find(r=>r.id===id)).filter(Boolean); const sourceText=origins.length?`<small style="color:var(--muted);opacity:.72">來源：${origins.map(r=>esc(r.type+' '+r.date)).join('、')}</small>`:''; return `<div class="item"><input class="check" type="checkbox" data-action="toggle-unit" data-id="${esc(unit.id)}" ${unit.done ? 'checked' : ''} aria-label="完成單元"><div class="grow ${completed ? 'done-name' : ''}">${esc(unit.name)}${sourceText}</div><div class="item-actions">${completed ? '' : `<button class="ghost" type="button" data-action="make-task" data-id="${esc(unit.id)}">排入今日</button>`}<button class="ghost iconbtn" type="button" data-action="edit-unit" data-id="${esc(unit.id)}">✏️</button><button class="ghost danger iconbtn" type="button" data-action="delete-unit" data-id="${esc(unit.id)}">🗑️</button></div></div>`; };
-      return `<div class="panel"><div class="row"><div><h2>${esc(subject.name)}</h2><div class="muted">${done}/${units.length} 個單元完成</div></div><button class="secondary" type="button" data-action="add-unit" data-id="${esc(subject.id)}">＋ 單元</button></div>
+      return `<div class="panel subject-card"><div class="row"><div><h2>${esc(subject.name)}</h2><div class="muted">${done}/${units.length} 個單元完成</div></div><div class="head-actions"><button class="secondary" type="button" data-action="add-unit" data-id="${esc(subject.id)}">＋ 單元</button><button class="ghost" type="button" data-action="bulk-add-units" data-id="${esc(subject.id)}">大量新增</button></div></div>
+        ${subjectEditMode ? `<div class="subject-order-tools"><span class="muted">排序 ${subjectIndex+1} / ${db.subjects.length}</span><div><button class="secondary iconbtn" type="button" data-action="move-subject" data-id="${esc(subject.id)}" data-direction="up" ${subjectIndex===0?'disabled':''}>↑ 上移</button><button class="secondary iconbtn" type="button" data-action="move-subject" data-id="${esc(subject.id)}" data-direction="down" ${subjectIndex===db.subjects.length-1?'disabled':''}>↓ 下移</button></div></div>` : ''}
         <div class="bar"><span style="width:${percent(done, units.length)}%"></span></div>
         <div class="item-actions" style="margin-top:10px;flex-wrap:wrap"><button class="secondary iconbtn" type="button" data-action="add-lesson" data-id="${esc(subject.id)}">＋ 記錄上課</button><button class="ghost iconbtn" type="button" data-action="edit-class-schedule" data-id="${esc(subject.id)}">設定上課時間</button><button class="ghost iconbtn" type="button" data-action="edit-subject" data-id="${esc(subject.id)}">✏️ 修改科目</button><button class="ghost danger iconbtn" type="button" data-action="delete-subject" data-id="${esc(subject.id)}">🗑️ 刪除科目</button></div>
         ${activeUnits.length ? activeUnits.map(unit => unitRow(unit)).join('') : (units.length ? '<div class="empty">這科的單元都完成了！</div>' : '<div class="empty">尚未新增單元</div>')}
         ${completedUnits.length ? `<details class="completed-list"><summary>已完成單元（${completedUnits.length}）</summary>${completedUnits.map(unit => unitRow(unit, true)).join('')}</details>` : ''}</div>`;
     }).join('');
-    return `<div class="row sectionhead"><h2>我的科目</h2><button type="button" data-action="add-subject">＋ 新增科目</button></div>${cards || '<div class="panel empty">先新增一個科目，例如：國文、英文、數學。</div>'}`;
+    return `<div class="row sectionhead"><h2>我的科目</h2><div class="head-actions"><button class="secondary" type="button" data-action="toggle-subject-edit">${subjectEditMode?'完成':'編輯模式'}</button><button type="button" data-action="add-subject">＋ 新增科目</button></div></div>${subjectEditMode ? `<div class="panel subject-layout-panel"><div class="row"><div><strong>科目排版</strong><div class="muted">選擇科目卡片的顯示密度</div></div><div class="head-actions"><button class="${db.subjectLayout==='standard'?'':'secondary'}" type="button" data-action="subject-layout" data-layout="standard">標準</button><button class="${db.subjectLayout==='compact'?'':'secondary'}" type="button" data-action="subject-layout" data-layout="compact">緊湊</button></div></div><div class="formhint">使用上方箭頭調整科目順序，完成後按「完成」。</div></div>` : ''}<div class="subjects-list ${db.subjectLayout==='compact'?'compact':''}">${cards || '<div class="panel empty">先新增一個科目，例如：國文、英文、數學。</div>'}</div>`;
   }
 
   function examsView() {
@@ -753,6 +757,27 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
     const name = prompt('單元名稱');
     if (name && name.trim()) { db.units.push({id:makeId(), subject:subjectId, name:name.trim(), done:false}); save(); }
   }
+  function bulkAddUnitsEditor(subjectId) {
+    const subject=db.subjects.find(x=>x.id===subjectId); if(!subject)return;
+    $('#app').insertAdjacentHTML('beforeend', `<div class="modal-backdrop" data-action="modal-close"><div class="task-modal" role="dialog" aria-modal="true" aria-label="大量新增科目內容"><div class="row"><div><div class="muted">快速建立</div><h2>大量新增科目內容</h2></div><button class="ghost" type="button" data-action="cancel-task">取消</button></div><div class="formhint">目前科目：${esc(subject.name)}。把整理好的內容貼在下方，每一行會建立一個單元；從試算表複製多欄資料也可以，會依照儲存格拆開。</div><label for="bulkUnitText">貼上內容</label><textarea id="bulkUnitText" rows="10" placeholder="第一章 緒論
+1-1 認識基本概念
+1-2 基本原理
+第二章 電路分析"></textarea><div id="bulkUnitPreview" class="formhint">尚未輸入內容</div><div class="formhint">會自動略過空白行、項目前面的編號符號，以及這個科目中已存在的同名內容；不會刪除或覆蓋舊資料。</div><div class="actions"><button class="primary-action" type="button" data-action="save-bulk-units" data-id="${esc(subjectId)}">新增內容</button></div></div></div>`);
+    const field=$('#bulkUnitText'); if(field) field.focus();
+  }
+  function parseBulkUnitNames(raw) {
+    return String(raw||'').split(/[\r\n\t]+/).map(x=>x.trim().replace(/^(?:[-*•·]+\s*|\d+[.)、．]\s*)/, '').trim()).filter(Boolean);
+  }
+  function saveBulkUnits(subjectId) {
+    const subject=db.subjects.find(x=>x.id===subjectId), field=$('#bulkUnitText'); if(!subject||!field)return;
+    const names=parseBulkUnitNames(field.value); if(!names.length){alert('請先貼上要新增的內容。');return;}
+    const existing=new Set(db.units.filter(u=>u.subject===subjectId).map(u=>u.name.trim().toLocaleLowerCase()));
+    const unique=[...new Set(names.filter(n=>!existing.has(n.toLocaleLowerCase())))];
+    if(!unique.length){alert('這些內容都已經存在，沒有新增重複項目。');return;}
+    unique.forEach(name=>db.units.push({id:makeId(),subject:subjectId,name,done:false}));
+    save();
+    alert(`已新增 ${unique.length} 項內容。${names.length-unique.length>0?'已略過 '+(names.length-unique.length)+' 項重複或已存在的內容。':''}`);
+  }
   function addTask() { taskEditor(null, ''); }
   function quickAdd() {
     const field = $('#quickTask');
@@ -860,6 +885,17 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
     reader.readAsText(file);
   }
 
+  $('#app').addEventListener('input', event => {
+    if(event.target && event.target.id==='bulkUnitText') {
+      const preview=$('#bulkUnitPreview'); if(!preview)return;
+      const names=parseBulkUnitNames(event.target.value);
+      const subjectId=$('[data-action="save-bulk-units"]')?.dataset.id;
+      const existing=new Set(db.units.filter(u=>u.subject===subjectId).map(u=>u.name.trim().toLocaleLowerCase()));
+      const fresh=[...new Set(names.filter(n=>!existing.has(n.toLocaleLowerCase())))];
+      preview.textContent=names.length?`辨識到 ${names.length} 項，預計新增 ${fresh.length} 項`:'尚未輸入內容';
+    }
+  });
+
   $('#tabs').addEventListener('click', event => {
     const button = event.target.closest('button[data-tab]');
     if (!button) return;
@@ -891,8 +927,13 @@ input,select{min-height:46px;text-align:left}button{min-height:40px;display:inli
     else if (action === 'stats-back') { statsDetail=null; render(); }
     else if (action === 'start-timer') { if(db.activeTimer){alert('目前已有一個計時中的任務，請先結束。');return;} const task=db.tasks.find(t=>t.id===id); const unit=task?.unit?db.units.find(u=>u.id===task.unit):null; db.activeTimer={taskId:id,taskTitle:task?.title||'自主學習',subject:unit?.subject||'',startedAt:Date.now()}; save(); }
     else if (action === 'stop-timer') { const active=db.activeTimer; if(active){const endedAt=Date.now(); const durationMs=Math.max(0,endedAt-active.startedAt); if(durationMs>=1000){db.studySessions=db.studySessions||[];db.studySessions.push({id:makeId(),taskId:active.taskId||'',taskTitle:active.taskTitle||'自主學習',subject:active.subject||'',startedAt:new Date(active.startedAt).toISOString(),endedAt:new Date(endedAt).toISOString(),date:dateKey(new Date(active.startedAt)),durationMs});} db.activeTimer=null; save();} }
+    else if (action === 'toggle-subject-edit') { subjectEditMode=!subjectEditMode; render(); }
+    else if (action === 'subject-layout') { db.subjectLayout=button.dataset.layout==='compact'?'compact':'standard'; save(); }
+    else if (action === 'move-subject') { const at=db.subjects.findIndex(x=>x.id===id),to=at+(button.dataset.direction==='up'?-1:1); if(at>=0&&to>=0&&to<db.subjects.length){const [item]=db.subjects.splice(at,1);db.subjects.splice(to,0,item);save();} }
     else if (action === 'add-subject') addSubject();
     else if (action === 'add-unit') addUnit(id);
+    else if (action === 'bulk-add-units') bulkAddUnitsEditor(id);
+    else if (action === 'save-bulk-units') saveBulkUnits(id);
     else if (action === 'add-lesson') lessonEditor(id || '');
     else if (action === 'edit-class-schedule') classScheduleEditor(id);
     else if (action === 'add-task') addTask();
